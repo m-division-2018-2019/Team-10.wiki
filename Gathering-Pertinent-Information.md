@@ -1,5 +1,4 @@
-# Gathering Pertinent Information
-## Introduction
+# Introduction
 
 Gesture Based Robotics deals with robots which involve human-machine interaction - where a robot is controlled through hand movements.
 The robot takes inputs from your hand gestures and moves accordingly.
