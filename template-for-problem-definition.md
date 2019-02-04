@@ -5,7 +5,7 @@ Designer:
 
 2.Rashmi s.
 
-3.Sampreeta
+3.Samprita K.V
 
 4.Dipangsuman
 
@@ -29,7 +29,7 @@ clients:
 
  obtain the informtion through basic survey and customer information arrive at requirements
 
-|roll no|observation|requirements|
+|Sl no|observation|requirements|
 |-------|------------|-----------|
 1
 2
