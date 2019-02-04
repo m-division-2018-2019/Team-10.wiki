@@ -43,8 +43,8 @@ To date,  the  most effective  way  for  HCI (Human  Computer Interaction)  is  
 fig 2 gesture based TV remote control
 
 |SL NO|electrical components|mechanical components|working principle identified|links|
-|---------------------------|---------------------|----------------------------|-----|                                                     
-|1|Raspberry pi 1 model A+|                       |                            |       
+|-----|---------------------|---------------------|----------------------------|-----|                                                     
+|1|Raspberry pi 1 model A+|                       |                            |https://www.hackster.io/fvdbosch/gesture-based-tv-remote-control-bc8187      | 
 |2|Skywriter HAT|                                 |                            |
 |3|IR LED|                                        |                            |
 |4|IR LED|                                        |                            |
