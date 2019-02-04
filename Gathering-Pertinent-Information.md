@@ -7,11 +7,9 @@ The robot takes inputs from your hand gestures and moves accordingly.
 • The robot and the Gesture device are connected wirelessly via radio waves. 
 • The wireless communication enables the user to interact with the robot in a more friendly way. 
 • Thus, such gesture-based interfaces can not only substitute the common interface devices but can also be exploited to extend their functionality
-1. What kind of information sources are to be searched?
 
+# Gesture controlled Robot for Military purpose
 
-https://youtu.be/y-Xkcr064h0
-
-
-
-
+The requirement for gesture controlled robots are on ascent for military purposes, which is called as Unmanned ground vehicles (UGVs). These robots are utilized to increase the warrior's capacity in an open territory. In the last few years, tremendous research is going on in various parts of the world to develop robots for military purposes
+The gesture control mode helps the soldier on war  field  to  control  the  robot  using  wireless  modem. Ultimately,  the  robot  will  be  controlled  by  hand  gestures which are tracked by the IMU (Inertial Measurement Unit).
+![](https://www.researchgate.net/profile/Mithileysh_Sathiyanarayanan/publication/265425730/figure/fig1/AS:669538215530504@1536641758430/Gloves-to-control-Unmanned-Ground-Vehicle_Q320.jpg)
