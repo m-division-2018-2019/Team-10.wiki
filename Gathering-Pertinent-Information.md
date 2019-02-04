@@ -11,6 +11,13 @@ The robot takes inputs from your hand gestures and moves accordingly.
 # Gesture controlled Robot for Military purpose
 
 The requirement for gesture controlled robots are on ascent for military purposes, which is called as Unmanned ground vehicles (UGVs). These robots are utilized to increase the warrior's capacity in an open territory. In the last few years, tremendous research is going on in various parts of the world to develop robots for military purposes
-The gesture control mode helps the soldier on war  field  to  control  the  robot  using  wireless  modem. Ultimately,  the  robot  will  be  controlled  by  hand  gestures which are tracked by the IMU (Inertial Measurement Unit).
+The gesture control mode helps the soldier on war  field  to  control  the  robot  using  wireless  modem. Ultimately,  the  robot  will  be  controlled  by  hand  gestures which are tracked by the IMU.
 ![](https://www.researchgate.net/profile/Mithileysh_Sathiyanarayanan/publication/265425730/figure/fig1/AS:669538215530504@1536641758430/Gloves-to-control-Unmanned-Ground-Vehicle_Q320.jpg)
-fig 1
+
+fig 1 Gesture based robot for military purpose
+
+|Sl no|electrical components|mechanical components|working principle identified|links|
+|-----|---------------------|---------------------|----------------------------|-----|
+|1|ARDUINO MICROCONTROLLER|                       |                                                 |https://www.researchgate.net/publication/278158482_Unmanned_Ground_Vehicle_UG_thesis|
+|2|INERTIAL MEASUREMENT UNIT|                     |                            |
+|3|
