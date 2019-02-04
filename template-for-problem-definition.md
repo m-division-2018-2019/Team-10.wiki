@@ -2,8 +2,11 @@ problem definition
 Designer:
 
 1.Indrani
+
 2.Rashmi s.
+
 3.Sampreeta
+
 4.Dipangsuman
 
 
@@ -11,17 +14,17 @@ clients:
 
 1.kaushik sir.
 
-|roll no|          questions such as        |this question help the designer to|
-|-------|-----------------------------------|----------------------------------|
-1
-2
+|roll no|    questions such as           |this question help the designer to|
+|-------|--------------------------------|----------------------------------|
+1          
+2                                          Establish clients objectives
 3
 4
 5
-6
+6                                           Identify constraints
 7
 8
-9
+9                                           Establish functions
 10
 
  obtain the informtion through basic survey and customer information arrive at requirements
