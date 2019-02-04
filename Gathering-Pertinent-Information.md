@@ -20,4 +20,15 @@ fig 1 Gesture based robot for military purpose
 |-----|---------------------|---------------------|----------------------------|-----|
 |1|ARDUINO MICROCONTROLLER|                       |                                                 |https://www.researchgate.net/publication/278158482_Unmanned_Ground_Vehicle_UG_thesis|
 |2|INERTIAL MEASUREMENT UNIT|                     |                            |
-|3|
+|3|ZIGBEE RADIO MODEM |                           |                            |
+|4|78XX ICS|                                      |                            |
+|5|ELECTROMAGNETIC COMPASS |                      |                            |
+|6|MODULE GPS RECIEVER SYSTEM |                   |                            |
+|7|H-BRIDGE|                                      |                            |
+|8|LITHIUM POLYMER BATTERY |                      |                            |
+|9|FTDI CHIP |                                    |                            |
+|10|WEBCAM |                                      |                            |
+|11|2X RELAY BOARD IR SENSORS |                   |                            |
+|12|NICKEL-CADMIUM BATTERY |                      |                            |
+|13|SERVO MOTOR|                                  |                            |
+|14|DC MOTOR |                                    |                            |
