@@ -1,5 +1,6 @@
 problem definition
 Designer:
+
 1.Indrani
 2.Rashmi s.
 3.Sampreeta
@@ -7,10 +8,11 @@ Designer:
 
 
 clients:
+
 1.kaushik sir.
 
-|roll no|questions such as|this question help the designer to|
-|-------|-----------------|----------------------------------|
+|roll no|          questions such as        |this question help the designer to|
+|-------|-----------------------------------|----------------------------------|
 1
 2
 3
