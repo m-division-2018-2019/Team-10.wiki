@@ -30,5 +30,12 @@ fig 1 Gesture based robot for military purpose
 |10|WEBCAM |                                      |                            |
 |11|2X RELAY BOARD IR SENSORS |                   |                            |
 |12|NICKEL-CADMIUM BATTERY |                      |                            |
-|13|SERVO MOTOR|                                  |                            |
-|14|DC MOTOR |                                    |                            |
+|13|                                              |     DC MOTOR |
+|14|                                              |    SERVO MOTOR |
+                                                              
+                                   
+
+                           
+
+
+
