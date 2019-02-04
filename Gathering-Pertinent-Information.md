@@ -32,8 +32,28 @@ fig 1 Gesture based robot for military purpose
 |12|NICKEL-CADMIUM BATTERY |                      |                            |
 |13|                                              |     DC MOTOR |
 |14|                                              |    SERVO MOTOR |
+
+
+# Gesture Based TV Remote Control
+Gesture  recognition  uses  variety  of  different systems  in  order  to  process  the  detection,  tracking  and recognition  of  the  gesture.
+To date,  the  most effective  way  for  HCI (Human  Computer Interaction)  is  dependend on  intermediate device  – remote control,  teach pendant or computer mouse, data glove  and many others.  The use of human gesture as an input to a computer system  has the  advantages  in  terms  of  its  flexibility  and  ease  of access.  We  proposed  a  gesture  based control system for effective HCI interfaces based of coordinate features. The focus is on using the proposed coordinate features to correctly classify a number of human gestures corresponding to specific functions. The system was setup based on Kinect 360 and Labview interfaces to control four specific functions based on four human gestures using coordinate features. The feasibility  and  the performance  of  the  system  was  examined  in  terms  of its  accuracy,  operational  distance  and lighting condition. Our experimental results showed that the proposed coordinate features  could be used for gesture based remote control.
+
+![](https://hackster.imgix.net/uploads/cover_image/file/122010/IMG_0952.jpg?auto=compress&w=900&h=675&fit=min&fm=jpg)
+
+fig 2 gesture based TV remote control
+
+|SL NO|electrical components|mechanical components|working principle identified|links|
+|---------------------------|---------------------|----------------------------|-----|                                                     
+|1|Raspberry pi 1 model A+|                       |                            |       
+|2|Skywriter HAT|                                 |                            |
+|3|IR LED|                                        |                            |
+|4|IR LED|                                        |                            |
+|5|IR receiver (generic)|                         |                            |
+|6|General Purpose Transistor NPN|                |                            |
+|7|Resistor 10k ohm|                              |                            |
+|8|Resistor 47.5 ohm|                             |                            |
                                                               
-                                   
+                                  
 
                            
 
