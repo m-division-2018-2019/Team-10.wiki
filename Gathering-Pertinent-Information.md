@@ -52,6 +52,27 @@ fig 2 gesture based TV remote control
 |6|General Purpose Transistor NPN|                |                            |
 |7|Resistor 10k ohm|                              |                            |
 |8|Resistor 47.5 ohm|                             |                            |
+
+# Gesture controlled Lock
+This project is easy to make and use. Feel free to use any kind of servo or latching mechanism with this project. This is meant to be a starting platform for a gesture based lock.
+
+![](https://hackster.imgix.net/uploads/attachments/253692/gesturelock_igUSe9A1X3.gif?auto=compress&gifq=35&w=900&h=675&fit=min&fm=jpg)
+
+|sl no|Electrical components|Mechanical components|working principle identified|links|
+|-----|---------------------|---------------------|----------------------------|-----|
+|1|SparkFun APDS-9960|                            |                            |https://www.hackster.io/gatoninja236/gesture-controlled-lock-e98332     |
+|2|Arduino UNO & Genuino UNO|                     |                            |     |
+|3|RGB Diffused Common Cathode|                   |                            |     |
+|4|Adafruit standard LCD 16x2 white on blue|      |                            |     |
+|5|Resistor 4.75k ohm|                            |                            |     |
+|6|Jumper wires (generic)|                        |                            |     |
+
+
+
+
+
+
+
                                                               
                                   
 
