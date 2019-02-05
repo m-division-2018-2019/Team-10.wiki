@@ -17,14 +17,14 @@ clients:
 |roll no|    questions such as           |this question help the designer to|
 |-------|--------------------------------|----------------------------------|
 1          
-2                                          Establish clients objectives
+2                                            Establish clients objectives
 3
 4
 5
-6                                           Identify constraints
+6                                             Identify constraints
 7
 8
-9                                           Establish functions
+9                                            Establish functions
 10
 
  obtain the informtion through basic survey and customer information arrive at requirements
