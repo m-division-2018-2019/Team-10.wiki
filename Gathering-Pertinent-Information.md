@@ -26,15 +26,13 @@ fig 1 Gesture based robot for military purpose
 |6|MODULE GPS RECIEVER SYSTEM |                   |  to build a modular mobile robot that can navigate around its way using GPS.                           |www.robotshop.com ›
 |7|H-BRIDGE|                                      |  H bridge motor (driver) controllers are the most common circuit for many robotics hobbyists. Further H Bridge driver circuits are the initial step of getting started with robotics (how to make robots? build a robot, etc).                           |www.circuitsgallery.com
 |8|LITHIUM POLYMER BATTERY |                      | provides power supply for robot to work                           |
-|9|FTDI CHIP |                                    |                            |
+|9|FTDI CHIP |                                    |  FTDI breakout board allows standard serial comms from the like of Arduino Pro Mini                       |
 |10|WEBCAM |                                      | is essentially any camera that's connected to a web-enabled device, such as your laptop or desktop computer.More »                            |
-|11|2X RELAY BOARD IR SENSORS |                   |                            |
-|12|NICKEL-CADMIUM BATTERY |                      |                            |
-|13|DC MOTOR                                           |   |
-|14|SERVO MOTOR                                             |     |
+|11|2X RELAY BOARD IR SENSORS |                   |IR sensor can measure the heat of an object as well as detects the motion.                            |https://www.elprocus.com/infrared-ir-sensor
+|12|DC MOTOR |                 |provides electrical energy to mechanical energy   |
 
 
-# Gesture Based TV Remote Control
+   # Gesture Based TV Remote Control
 Gesture  recognition  uses  variety  of  different systems  in  order  to  process  the  detection,  tracking  and recognition  of  the  gesture.
 To date,  the  most effective  way  for  HCI (Human  Computer Interaction)  is  dependend on  intermediate device  – remote control,  teach pendant or computer mouse, data glove  and many others.  The use of human gesture as an input to a computer system  has the  advantages  in  terms  of  its  flexibility  and  ease  of access.  We  proposed  a  gesture  based control system for effective HCI interfaces based of coordinate features. The focus is on using the proposed coordinate features to correctly classify a number of human gestures corresponding to specific functions. The system was setup based on Kinect 360 and Labview interfaces to control four specific functions based on four human gestures using coordinate features. The feasibility  and  the performance  of  the  system  was  examined  in  terms  of its  accuracy,  operational  distance  and lighting condition. Our experimental results showed that the proposed coordinate features  could be used for gesture based remote control.
 
@@ -44,14 +42,13 @@ fig 2 gesture based TV remote control
 
 |SL NO|electrical components|mechanical components|working principle identified|links|
 |-----|---------------------|---------------------|----------------------------|-----|                                                     
-|1|Raspberry pi 1 model A+|                       |                            |https://www.hackster.io/fvdbosch/gesture-based-tv-remote-control-bc8187      | 
-|2|Skywriter HAT|                                 |                            |
+|1|Raspberry pi 1 model A+|                       |this mode of camera fits the case much better and without lens distortion and results in a clear picture.                           |https://www.hackster.io/fvdbosch/gesture-based-tv-remote-control-bc8187      | 
+|2|Skywriter HAT|                                 |uses electrical near-field 3D sensing to generate positional data and detect common gestures like flicks and taps.                            |https://shop.pimoroni.com
 |3|IR LED|                                        |                            |
-|4|IR LED|                                        |                            |
-|5|IR receiver (generic)|                         |                            |
-|6|General Purpose Transistor NPN|                |                            |
-|7|Resistor 10k ohm|                              |                            |
-|8|Resistor 47.5 ohm|                             |                            |
+|4|IR receiver (generic)|                         |                            |
+|5|General Purpose Transistor NPN|                |                            |
+|6|Resistor 10k ohm|                              |                            |
+|7|Resistor 47.5 ohm|     resistor       | controls the flow of current   |
 
 # Gesture controlled Lock
 This project is easy to make and use. Feel free to use any kind of servo or latching mechanism with this project. This is meant to be a starting platform for a gesture based lock.
