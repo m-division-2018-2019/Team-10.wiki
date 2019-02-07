@@ -18,7 +18,7 @@ fig 1 Gesture based robot for military purpose
 
 |Sl no|electrical components|mechanical components|working principle identified|links|
 |-----|---------------------|---------------------|----------------------------|-----|
-|1|ARDUINO MICROCONTROLLER| arduino Uno (Atmega32) is fed with some set of code.|                                                                    |https://www.researchgate.net/publication/278158482_Unmanned_Ground_Vehicle_UG_thesis|
+|1|ARDUINO MICROCONTROLLER|                       |arduino Uno (Atmega32) is fed with some set of code.|                                                                    |https://www.researchgate.net/publication/278158482_Unmanned_Ground_Vehicle_UG_thesis|
 |2|INERTIAL MEASUREMENT UNIT|                     |                            |
 |3|ZIGBEE RADIO MODEM |                           |                            |
 |4|78XX ICS|                                      |                            |
