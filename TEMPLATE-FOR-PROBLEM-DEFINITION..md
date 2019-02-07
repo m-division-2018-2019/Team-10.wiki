@@ -25,19 +25,22 @@
 
 ## NEED ANALYSIS:
 
-|SERIAL NO.|    questions such as                                          |this question helps the designer to|
-|----------|---------------------------------------------------------------|----------------------------------|
-|01.|What kind of examination parameters are you primarily concerned about?|_Determining clients objectives_|
-|02.|How vast of an area are you going to inspect approximately?           |_Determining clients objectives|
-|03.|What kind of crops should the machine inspect?                        |_Determining clients objective_|
-|04.||_determining clients objectives|
-|05.|What are the desirable dimensions of the instrument?                  |_Identifying constraints_|
-|06.|What should be the gross weight of the entire instrument?             |_Identifying constraints_|
-|07.|What is your budget for the complete system?                          |_Identifying constraints_|
-|08.|What should be the range of the instrument?                           |_Identifying constraints_|
-|09.|What kind of images should the machine capture(based on soil quality ,crop damage ,insect infestation)? |_identifying functions_|
-                                                                           
-     
+|SERIAL NO.|APPARENT QUESTIONS|FACILITATES THE DESIGNER IN|
+|----------|------------------|---------------------------|
+|01.|What kind of examination parameters are you primarily concerned about?|_DETERMINING CLIENT'S OBJECTIVES_|
+|02.|How vast of an area are you going to inspect approximately?|_DETERMINING CLIENT'S OBJECTIVES_|
+|03.|What kind of materials should be used to construct the instrument?|_DETERMINING CLIENT'S OBJECTIVES_|
+|04.|What should be the means of communication with the instrument?|_DETERMINING CLIENT'S OBJECTIVES_|
+|05.|What are the desirable dimensions of the instrument?|_IDENTIFYING CONSTRAINTS_|
+|06.|What should be the gross weight of the entire instrument?|_IDENTIFYING CONSTRAINTS_|
+|07.|What is your budget for the complete system?|_IDENTIFYING CONSTRAINTS_|
+|08.|What should be the range of the instrument?|_IDENTIFYING CONSTRAINTS_|
+|09.|What kind of observations should the instrument be capable of making?|_ESTABLISHING FUNCTIONS_|
+|10.|Does the instrument have to be movable?|_ESTABLISHING FUNCTIONS_|
+|11.|Should the instrument feature built-in customized surveillance functions?|_ESTABLISHING FUNCTIONS_|
+|12.|Should the instrument share the records in real time or store them in a memory unit?|_ESTABLISHING FUNCTIONS_|
+|13.|Should the instrument be designed for prolonged and robust use and be expendable in all weather conditions?|_ESTABLISHING FUNCTIONS_|
+
 **Information through basic survey and customer interaction**
 
 
