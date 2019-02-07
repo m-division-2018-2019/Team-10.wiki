@@ -86,10 +86,13 @@ Rank the objectives in order of decreasing value of importance and the list is
 Based on the information gathered through the interaction with client ,initial survey and completing phase 1.1 the problem definition is formulated as follows .
 
 Problem definition version 1.1
-
-
+ The machine should be able to capture images and videos by inspecting the specified area.
+Machine should be user friendly and should also have high storage capacity
 
 Problem definition version 1.2
+The machine is to be designed in such a way that it should capture images and videos by inspecting the specified area.
+It should be user friendly and also have high storage capacity.  
+ 
 
 
 
