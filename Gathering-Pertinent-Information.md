@@ -22,9 +22,9 @@ fig 1 Gesture based robot for military purpose
 |2|INERTIAL MEASUREMENT UNIT|                     |    This is a test platform built for testing and implementing sensor fusion algorithms for a flying robot under development                         |www.modularcircuits.com/blog
 |3|ZIGBEE RADIO MODEM |                           |It’s a computer system located at a 78XX ICS remote place away from the UGV which controls it ELECTROMAGNETIC COMPASS using keyboard                            |www.academia.edu/7933661/
 |4|78XX ICS|                                      |memory of computer system                            |
-|5|ELECTROMAGNETIC COMPASS |                      |                            |
-|6|MODULE GPS RECIEVER SYSTEM |                   |                            |
-|7|H-BRIDGE|                                      |                            |
+|5|ELECTROMAGNETIC COMPASS |                      |provides direction for the robot to work based on the code assaigned                            |https://www.researchgate.net/publication/264120967/
+|6|MODULE GPS RECIEVER SYSTEM |                   |  to build a modular mobile robot that can navigate around its way using GPS.                           |www.robotshop.com ›
+|7|H-BRIDGE|                                      |  H bridge motor (driver) controllers are the most common circuit for many robotics hobbyists. Further H Bridge driver circuits are the initial step of getting started with robotics (how to make robots? build a robot, etc).                           |www.circuitsgallery.com
 |8|LITHIUM POLYMER BATTERY |                      | provides power supply for robot to work                           |
 |9|FTDI CHIP |                                    |                            |
 |10|WEBCAM |                                      |                            |
