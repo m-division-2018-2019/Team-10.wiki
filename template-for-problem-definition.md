@@ -38,9 +38,9 @@ _**USERS**
 |06.|What should be the gross weight of the entire instrument?             |_Identifying constraints_|
 |07.|What is your budget for the complete system?                          |_Identifying constraints_|
 |08.|What should be the range of the instrument?                           |_Identifying constraints_|
-|09.|What kind of images should the machine capture(based on soil quality   |_identifying functions_|
-     ,crop damage ,insect infestation)?
-
+|09.|What kind of images should the machine capture(based on soil quality,crop damage ,insect infestation)? |_identifying functions_|
+                                                                           
+     
 **Information through basic survey and customer interaction**
 
 
@@ -60,31 +60,30 @@ _**USERS**
 
 |SL.NO|      objectives      |
 |-----|----------------------|
-|01.|
-|02.|
-|03.|
-|04.|
+|01.|It should be able to inspect the specified area.|
+|02.|The machine should be user friendly|
+|03.|It should be able to capture images and videos |
+|04.|It should have high storage capacity to capture images.|
 
+1.2 prioritize the identified design objectives
 
-1.2 priortise the identified design objectives
+***Pair wise comparison chart***
 
-***Pair wise comparision chart***
-
-|objectives| @@@@@@@@@|@@@@@@@@@@@@@@|22@@@322222@@@|@@@@@@@@@|
-|----------|----------|-------------|--------------|---------|
-|***8|      |
-|!|
-|#|
-|2|
-
+|objectives|Inspection of area_| user friendly| capture images and videos| storage capacity |Total|
+|----------|-------------------|--------------|--------------------------|------------------|-----|
+|Inspection of area|  ****  | 1   | 0  | 1 |   2 | 
+|user friendly| 0 | **** | 0 | 1 |   1 |
+|capture images and videos| 1 | 1 |  **** |  1 |  3 |
+|storage capacity| 0 | 0| 0 |**** |  0|
 
 Rank the objectives in order of decreasing value of importance and the list is 
 
-1.
-2.
-3.
-4.
+1.Capture images and videos
+2.Inspection of area
+3.User friendly
+4.Storage capacity
 
+Based on the information gathered through the interaction with client ,initial survey and completing phase 1.1 the problem definition is formulated as follows .
 
 Problem definition version 1.1
 
