@@ -52,7 +52,7 @@ _**USERS**
 | 6.|
 
 
-    ** 1.1 Identifying clients objectives**
+     1.1 Identifying clients objectives
 
         prepare a list of design objectives
 
@@ -75,12 +75,24 @@ _**USERS**
 |#|
 |2|
 
+
 Rank the objectives in order of decreasing value of importance and the list is 
+
 1.
 2.
 3.
 4.
 
+
+Problem definition version 1.1
+
+
+
+Problem definition version 1.2
+
+
+
+problem definition version 1.3
 
 
 
