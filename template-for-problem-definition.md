@@ -28,14 +28,45 @@ _**USERS**
 
 ## NEED ANALYSIS:
 
-|SERIAL NO.|    questions such as                                          |FACILITATES THE DESIGNER IN|
-|----------|---------------------------------------------------------------|---------------------------|
-|01.|What kind of examination parameters are you primarily concerned about?|_DETERMINING CLIENT'S OBJECTIVES_|
-|02.|How vast of an area are you going to inspect approximately?           |_DETERMINING CLIENT'S OBJECTIVES_|
-|03.|What should be the materials used to construct the instrument?        |_DETERMINING CLIENT'S OBJECTIVES_|
-|04.|How should be the instrument controlled and communicated with ideally?|_DETERMINING CLIENTS'S OBJECTIVES_|
-|05.|What are the desirable dimensions of the instrument?                  |_IDENTIFYING CONSTRAINTS_|
-|06.|What should be the gross weight of the entire instrument?             |_IDENTIFYING CONSTRAINTS_|
-|07.|What is your budget for the complete system?                          |_IDENTIFYING CONSTRAINTS_|
-|08.|What should be the range of the instrument?                           |_IDENTIFYING CONSTRAINTS_|
-- -
+|SERIAL NO.|    questions such as                                          |this question helps the designer to|
+|----------|---------------------------------------------------------------|----------------------------------|
+|01.|What kind of examination parameters are you primarily concerned about?|_Determining clients objectives_|
+|02.|How vast of an area are you going to inspect approximately?           |_Determining clients objectives|
+|03.|What should be the materials used to construct the instrument?        |_Determining clients objective_|
+|04.|How should be the instrument controlled and communicated with ideally?|_determining clients objectives|
+|05.|What are the desirable dimensions of the instrument?                  |_Identifying constraints_|
+|06.|What should be the gross weight of the entire instrument?             |_Identifying constraints_|
+|07.|What is your budget for the complete system?                          |_Identifying constraints_|
+|08.|What should be the range of the instrument?                           |_Identifying constraints_|
+
+**Information through basic survey and customer interaction**
+
+
+| sl.no   |Observation and from lit survey|requirements|
+|---------|-------------------------------|-------------|
+  1.
+  2.
+  3.
+  4.
+  5.
+  6.
+
+
+    ** 1.1 Identifying clients objectives**
+
+        *prepare a list of design odjectives*
+
+|SL.NO|      objectives      |
+|-----|----------------------|
+ 01.
+ 02.
+ 03.
+ 04.
+
+
+
+
+
+
+
+
