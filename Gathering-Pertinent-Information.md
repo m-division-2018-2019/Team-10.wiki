@@ -43,12 +43,11 @@ fig 2 gesture based TV remote control
 |SL NO|electrical components|mechanical components|working principle identified|links|
 |-----|---------------------|---------------------|----------------------------|-----|                                                     
 |1|Raspberry pi 1 model A+|                       |this mode of camera fits the case much better and without lens distortion and results in a clear picture.                           |https://www.hackster.io/fvdbosch/gesture-based-tv-remote-control-bc8187      | 
-|2|Skywriter HAT|                                 |uses electrical near-field 3D sensing to generate positional data and detect common gestures like flicks and taps.                            |https://shop.pimoroni.com
-|3|IR LED|                                        |                            |
-|4|IR receiver (generic)|                         |                            |
-|5|General Purpose Transistor NPN|                |                            |
-|6|Resistor 10k ohm|                              |                            |
-|7|Resistor 47.5 ohm|     resistor       | controls the flow of current   |
+|2|Skywriter HAT|                                 |uses electrical near-field 3D sensing to generate positional data and detect common gestures like flicks and taps.                            |https://shop.pimon/
+|3|IR receiver (generic)|                         |  IR sensor can measure the heat of an object as well as detects the motion.                    |
+|4|General Purpose Transistor NPN|                | performs the general function of junction biasing                           |
+|5|Resistor 10k ohm|                              |controls the current fflow by a specified resistor value                            |
+|6|Resistor 47.5 ohm|     resistor       | controls the flow of current   |
 
 # Gesture controlled Lock
 This project is easy to make and use. Feel free to use any kind of servo or latching mechanism with this project. This is meant to be a starting platform for a gesture based lock.
@@ -57,11 +56,11 @@ This project is easy to make and use. Feel free to use any kind of servo or latc
 
 |sl no|Electrical components|Mechanical components|working principle identified|links|
 |-----|---------------------|---------------------|----------------------------|-----|
-|1|SparkFun APDS-9960|                            |                            |https://www.hackster.io/gatoninja236/gesture-controlled-lock-e98332     |
-|2|Arduino UNO & Genuino UNO|                     |                            |     |
-|3|RGB Diffused Common Cathode|                   |                            |     |
-|4|Adafruit standard LCD 16x2 white on blue|      |                            |     |
-|5|Resistor 4.75k ohm|                            |                            |     |
+|1|SparkFun APDS-9960|                            |   APDS-9960 sensor that provides ambient light and color measuring.                          |https://www.hackster.io/gatoninja236/gesture-controlled-lock-e98332     |
+|2|Arduino UNO & Genuino UNO|                     |This is a microcontroller that recieves the data from the PIR sensor and sends output signals accordingly to the motor driver                            |     |
+|3|RGB Diffused Common Cathode|                   |A full featured driver board to control Red, Green, & Blue LEDs                            | https://pic-microcontroller.com/dmx-512-rgb-led-wash-light-control..    |
+|4|Adafruit standard LCD 16x2 white on blue|      |it is an library manager                            | https://cdn-learn.adafruit.com/downloads    
+|5|Resistor 4.75k ohm|                            |                            |regulates flow of current with specified value of 4.75k ohm     |
 |6|Jumper wires (generic)|                        |                            |     |
 
 
