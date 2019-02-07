@@ -27,11 +27,11 @@ fig 1 Gesture based robot for military purpose
 |7|H-BRIDGE|                                      |  H bridge motor (driver) controllers are the most common circuit for many robotics hobbyists. Further H Bridge driver circuits are the initial step of getting started with robotics (how to make robots? build a robot, etc).                           |www.circuitsgallery.com
 |8|LITHIUM POLYMER BATTERY |                      | provides power supply for robot to work                           |
 |9|FTDI CHIP |                                    |                            |
-|10|WEBCAM |                                      |                            |
+|10|WEBCAM |                                      | is essentially any camera that's connected to a web-enabled device, such as your laptop or desktop computer.More »                            |
 |11|2X RELAY BOARD IR SENSORS |                   |                            |
 |12|NICKEL-CADMIUM BATTERY |                      |                            |
-|13|                                              |     DC MOTOR |
-|14|                                              |    SERVO MOTOR |
+|13|DC MOTOR                                           |   |
+|14|SERVO MOTOR                                             |     |
 
 
 # Gesture Based TV Remote Control
