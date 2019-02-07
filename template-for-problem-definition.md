@@ -44,24 +44,46 @@ _**USERS**
 
 | sl.no   |Observation and from lit survey|requirements|
 |---------|-------------------------------|-------------|
-  1.
-  2.
-  3.
-  4.
-  5.
-  6.
+| 1.|
+| 2.|
+| 3.|
+| 4.|
+| 5.|
+| 6.|
 
 
     ** 1.1 Identifying clients objectives**
 
-        *prepare a list of design odjectives*
+        prepare a list of design objectives
 
 |SL.NO|      objectives      |
 |-----|----------------------|
- 01.
- 02.
- 03.
- 04.
+|01.|
+|02.|
+|03.|
+|04.|
+
+
+1.2 priortise the identified design objectives
+
+***Pair wise comparision chart***
+
+|objectives| @@@@@@@@@|@@@@@@@@@@@@@@|22@@@322222@@@|@@@@@@@@@|
+|***8      |
+|!|
+|#|
+|2|
+
+Rank the objectives in order of decreasing value of importance and the list is 
+1.
+2.
+3.
+4.
+
+
+
+
+
 
 
 
