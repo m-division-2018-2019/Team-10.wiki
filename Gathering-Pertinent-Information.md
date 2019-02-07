@@ -19,13 +19,13 @@ fig 1 Gesture based robot for military purpose
 |Sl no|electrical components|mechanical components|working principle identified|links|
 |-----|---------------------|---------------------|----------------------------|-----|
 |1|ARDUINO MICROCONTROLLER|                       |arduino Uno (Atmega32) is fed with some set of code.|                                                                    |https://www.researchgate.net/publication/278158482_Unmanned_Ground_Vehicle_UG_thesis|
-|2|INERTIAL MEASUREMENT UNIT|                     |                            |
-|3|ZIGBEE RADIO MODEM |                           |                            |
-|4|78XX ICS|                                      |                            |
+|2|INERTIAL MEASUREMENT UNIT|                     |    This is a test platform built for testing and implementing sensor fusion algorithms for a flying robot under development                         |www.modularcircuits.com/blog
+|3|ZIGBEE RADIO MODEM |                           |It’s a computer system located at a 78XX ICS remote place away from the UGV which controls it ELECTROMAGNETIC COMPASS using keyboard                            |www.academia.edu/7933661/
+|4|78XX ICS|                                      |memory of computer system                            |
 |5|ELECTROMAGNETIC COMPASS |                      |                            |
 |6|MODULE GPS RECIEVER SYSTEM |                   |                            |
 |7|H-BRIDGE|                                      |                            |
-|8|LITHIUM POLYMER BATTERY |                      |                            |
+|8|LITHIUM POLYMER BATTERY |                      | provides power supply for robot to work                           |
 |9|FTDI CHIP |                                    |                            |
 |10|WEBCAM |                                      |                            |
 |11|2X RELAY BOARD IR SENSORS |                   |                            |
