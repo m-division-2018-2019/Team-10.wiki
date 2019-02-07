@@ -14,7 +14,7 @@
 
 
 ## OUR NEED STATEMENT:
-A private firm has obtained an appreciable span of land for planting a new production facility and administrative branch. The board of the firm want to ensure that the land is dependable and apt for that purpose and hence have accounted geologists for this tasks. _The geologists are in need of fully automated observational instruments as a fundamental requirement for this task._ _**Generate appropriate solutions for this task.**_
+A private firm has obtained an appreciable span of land for planting a new production facility and administrative branch. The board of the firm wants to ensure that the land is dependable and apt for that purpose and hence have accounted a team of geologists for this task. _The geologists are in need of fully automated observational instruments as a fundamental requirement for this task._ _**Generate appropriate solutions for this task.**_
 
 _**CLIENTS** - PROF. KAUSHIK MALLIBHAT_
 
