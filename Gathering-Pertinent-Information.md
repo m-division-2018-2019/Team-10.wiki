@@ -61,7 +61,7 @@ This project is easy to make and use. Feel free to use any kind of servo or latc
 |3|RGB Diffused Common Cathode|                   |A full featured driver board to control Red, Green, & Blue LEDs                            | https://pic-microcontroller.com/dmx-512-rgb-led-wash-light-control..    |
 |4|Adafruit standard LCD 16x2 white on blue|      |it is an library manager                            | https://cdn-learn.adafruit.com/downloads    
 |5|Resistor 4.75k ohm|                            |                            |regulates flow of current with specified value of 4.75k ohm     |
-|6|Jumper wires (generic)|                        |                            |     |
+|6|Jumper wires (generic)|                        |helps in connecting cables from different specifications                            |     |
 
 
 
