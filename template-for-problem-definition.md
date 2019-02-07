@@ -38,7 +38,7 @@ _**USERS**
 |06.|What should be the gross weight of the entire instrument?             |_Identifying constraints_|
 |07.|What is your budget for the complete system?                          |_Identifying constraints_|
 |08.|What should be the range of the instrument?                           |_Identifying constraints_|
-|09.|What kind of images should the machine capture(based on soil quality,crop damage ,insect infestation)? |_identifying functions_|
+|09.|What kind of images should the machine capture(based on soil quality ,crop damage ,insect infestation)? |_identifying functions_|
                                                                            
      
 **Information through basic survey and customer interaction**
@@ -46,15 +46,13 @@ _**USERS**
 
 | sl.no   |Observation and from lit survey|requirements|
 |---------|-------------------------------|-------------|
-| 1.|
-| 2.|
-| 3.|
-| 4.|
-| 5.|
-| 6.|
+| 1.|Machine should be easily able to fly| Weight of the machine should be between 250-500 grams| 
+| 2.|The price of the machine should be affordable by the farmers| Cost of the machine should not exceed RS5000/-|
+| 3.|pictures captured by the machine should be easily understood by the farmers| HD quality camera can be used|
+| 4.|Machine should be able to capture many pictures simultaneously| It should have high storage capacity|
 
 
-     1.1 Identifying clients objectives
+     ## 1.1 Identifying clients objectives
 
         prepare a list of design objectives
 
@@ -65,9 +63,9 @@ _**USERS**
 |03.|It should be able to capture images and videos |
 |04.|It should have high storage capacity to capture images.|
 
-1.2 prioritize the identified design objectives
+## 1.2 prioritize the identified design objectives
 
-***Pair wise comparison chart***
+## ***Pair wise comparison chart***
 
 |objectives|Inspection of area_| user friendly| capture images and videos| storage capacity |Total|
 |----------|-------------------|--------------|--------------------------|------------------|-----|
@@ -76,7 +74,7 @@ _**USERS**
 |capture images and videos| 1 | 1 |  **** |  1 |  3 |
 |storage capacity| 0 | 0| 0 |**** |  0|
 
-Rank the objectives in order of decreasing value of importance and the list is 
+## Rank the objectives in order of decreasing value of importance and the list is 
 
 1.Capture images and videos
 2.Inspection of area
@@ -85,18 +83,34 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 Based on the information gathered through the interaction with client ,initial survey and completing phase 1.1 the problem definition is formulated as follows .
 
-Problem definition version 1.1
- The machine should be able to capture images and videos by inspecting the specified area.
-Machine should be user friendly and should also have high storage capacity
-
-Problem definition version 1.2
+## Problem definition version 1.1
 The machine is to be designed in such a way that it should capture images and videos by inspecting the specified area.
-It should be user friendly and also have high storage capacity.  
+It should be user friendly and also have high storage capacity.
+ 
+## 1.2 Identify constrains
+1.Weight of the machine should be between 250-500 grams.
+2.The frame size of the machine should be defined between 100mm-150mm.
+3.cost of the machine must be within Rs5000/-
+
+## Problem definition version 1.2
+The machine is to be designed in such a way that it should capture images and videos by inspecting the specified area.
+It should be user friendly and also have high storage capacity.Weight of the machine should be between 250-500 grams.
+The frame size of the machine should be defined between 100mm-150mm and cost of the machine must be within Rs5000/-.
+
+## 1.3 Establish function
+1.It can survey the crops for the farmer periodically to their liking. 
+2.It provides clear images of the fields.
+3.It can perform all the agricultural tasks( soil quality,crop damage ,insect infestation)
+ 
+## problem definition version 1.3
+The machine is to be designed in such a way that it should capture images and videos by inspecting the specified area.
+It should be user friendly and also have high storage capacity. Weight of the machine should be between 250-500 grams.
+The frame size of the machine should be defined between 100mm-150mm and cost of the machine must be within Rs5000/-.
+Machine can survey the crops periodically to their liking weekly or daily.It provides clear images of the fields and can perform all the agricultural tasks( soil quality,crop damage ,insect infestation).
  
 
 
 
-problem definition version 1.3
 
 
 
