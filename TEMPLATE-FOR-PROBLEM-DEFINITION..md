@@ -14,10 +14,10 @@
 
 
 **CLIENTS:**
-* **_KAUSHIK SIR_**
+* **_PROF. KAUSHIK MALLIBHAT_**
 
 **USERS:**
-* **_KAUSHIK SIR_**
+* **_PROF. KAUSHIK MALLIBHAT_**
 
 
 ***
@@ -70,19 +70,17 @@
 |02.|Device should be user-friendly and tough at the same time.|
 |03.|Device should capture clear images and videos.|
 |04.|Device requires high memory storage capacity to capture diverse data in one round.|
-|05.|Device should be a **_Green Device._**|
 
 ### 1.B: PRIORITIZE THE DESIGN OBJECTIVES:
 
 **_PAIR-WISE COMPARISON CHART (PCC):_**
 
-|OBJECTIVES|AREA INSPECTION|ACCESSIBILITY|DATA COLLECTION|STORAGE CAPACITY|ECO-FRIENDLY|TOTAL|
-|----------|---------------|-------------|---------------|----------------|------------|-----|
-|AREA INSPECTION |*****|  1  |  0  |  1  |  1  |  **3**  |
-|ACCESSIBILITY   |  0  |*****|  0  |  1  |  1  |  **2**  |
-|DATA COLLECTION |  1  |  1  |*****|  1  |  1  |  **4**  |
-|STORAGE CAPACITY|  0  |  0  |  0  |*****|  1  |  **1**  |
-|ECO-FRIENDLY    |  0  |  0  |  0  |  0  |*****|  **0**  |
+|OBJECTIVES|AREA INSPECTION|ACCESSIBILITY|DATA COLLECTION|STORAGE CAPACITY|TOTAL|
+|----------|---------------|-------------|---------------|----------------|-----|
+|AREA INSPECTION |*****|  1  |  0  |  1  |  **2**  |
+|ACCESSIBILITY   |  0  |*****|  0  |  1  |  **1**  |
+|DATA COLLECTION |  1  |  1  |*****|  1  |  **3**  |
+|STORAGE CAPACITY|  0  |  0  |  0  |*****|  **0**  |
 
 **_RANKING THE OBJECTIVES IN DECREASING ORDER OF THEIR IMPORTANCE, THE LIST IS AS FOLLOWS:_**
 
@@ -92,7 +90,6 @@
 |**L2**|AREA INSPECTION|
 |**L3**|ACCESSIBILITY|
 |**L4**|STORAGE CAPACITY|
-|**L5**|ECO-FRIENDLY|
 
 
 ***
@@ -109,11 +106,10 @@ _Based on the information gathered **through interaction with client, initial su
 01. Weight of the instrument should be **between 250-500 grams.**
 02. The frame size of the instrument should be defined **within 400mm x 400mm x 100mm.**
 03. Net cost of the instrument **_must be within Rs.5000._**
-04. The instrument should be **eco-friendly** also.
 
 ## PROBLEM DEFINITION (VERSION 1.2)
 
-> The instrument is to be designed in such a way that it should capture images and videos while inspecting the specified area. It should be user friendly and should also characterize high memory storage capacity to collect an appreciable amount of heterogeneous data. Weight of the instrument should be between 250-500 grams. The dimensions of the instrument should be restricted within 400mm x 400mm x 100mm cost of the machine must be within Rs. 5000 to ensure that it is economically feasible. The instrument should be eco-friendly also.
+> The instrument is to be designed in such a way that it should capture images and videos while inspecting the specified area. It should be user friendly and should also characterize high memory storage capacity to collect an appreciable amount of heterogeneous data. Weight of the instrument should be between 250-500 grams. The dimensions of the instrument should be restricted within 400mm x 400mm x 100mm. Net cost of the machine must be within Rs. 5000 to ensure that it is economically feasible.
 
 ### 1.D: FUNCTIONS OF THE INSTRUMENT:
 
@@ -122,7 +118,7 @@ _Based on the information gathered **through interaction with client, initial su
 
 ## PROBLEM DEFINITION (VERSION 1.3):
 
-> The instrument is to be designed in such a way that it should capture images and videos while inspecting the specified area. It should be user-friendly and should also characterize high memory storage capacity to collect an appreciable amount of heterogeneous data. Weight of the machine should be between 250-500 grams. The dimensions of the machine should be defined within 400mm x 400mm x 100mm and cost of the instrument must be within Rs. 5000 to ensure that it is economically feasible. The instrument should be eco-friendly too. The instrument can remotely supervise a large area for analysis periodically according to the user's will for attaining efficient and productive results. It provides clear images and videos of the fields.
+> The instrument is to be designed in such a way that it should capture images and videos while inspecting the specified area. It should be user-friendly and should also characterize high memory storage capacity to collect an appreciable amount of heterogeneous data. Weight of the machine should be between 250-500 grams. The dimensions of the machine should be defined within 400mm x 400mm x 100mm and cost of the instrument must be within Rs. 5000 to ensure that it is economically feasible. The instrument can remotely supervise a large area for analysis periodically according to the user's will for attaining efficient and productive results. It provides clear images and videos of the fields.
 
 
 ***
