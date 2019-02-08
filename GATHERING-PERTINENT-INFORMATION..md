@@ -33,10 +33,9 @@ _**Fig. 1 -** Gesture Controlled Robot for military applications._
 |**05.**|**ELECTROMAGNETIC COMPASS**|-|It is a compass that _determines directions using the principle of EMI, with the Earth's magnetic field acting as the induction field for an electric generator._ The electrical output of the generator vary depending on its orientation w.r.t the Earth's magnetic field. This variation in the generated voltage is measured allowing it to determine direction.|https://en.wikipedia.org/wiki/Earth_inductor_compass|
 |**06.**|**MODULE GPS RECEIVER SYSTEM**|-|Its is a satellite based radio navigation system owned by the US govt. operated by the US Air Force. It is _a global navigation satellite system that provides geolocation and time information to a GPS receiver anywhere on the Earth where there is an unobstructed line of sight to four or more GPS satellites._|https://en.wikipedia.org/wiki/Global_Positioning_System|
 |07.|H-BRIDGE|-|It is an electronic circuit that switches the polarity of the voltage applied to a load.|https://en.wikipedia.org/wiki/H_bridge|
-|8|LITHIUM POLYMER BATTERY |                      | provides power supply for robot to work                           |
-|9|FTDI CHIP |                                    |  FTDI breakout board allows standard serial comms from the like of Arduino Pro Mini                       |
-|10|WEBCAM |                                      | is essentially any camera that's connected to a web-enabled device, such as your laptop or desktop computer.More »                            |
-|11|2X RELAY BOARD IR SENSORS |                   |IR sensor can measure the heat of an object as well as detects the motion.                            |https://www.elprocus.com/infrared-ir-sensor
+|**08.**|**LITHIUM POLYMER BATTERY**|-|It is _the compact and rechargeable power source which will run the entire system._|https://en.wikipedia.org/wiki/Lithium-ion_battery|
+|**09.**|**FTDI CHIP**|This implement the USB protocol stack. The responsibility of this hardware is to tell your PC what it is (using some identification information) such that the computer can load the right driver for it, and also to manage the data transactions with the PC.|https://electronics.stackexchange.com/questions/14344/how-does-an-ftdi-chip-work|
+|**10.**|WEBCAM|11|2X RELAY BOARD IR SENSORS |                   |IR sensor can measure the heat of an object as well as detects the motion.                            |https://www.elprocus.com/infrared-ir-sensor
 |12|DC MOTOR |                 |provides electrical energy to mechanical energy   |
 
 
