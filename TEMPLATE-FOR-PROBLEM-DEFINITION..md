@@ -78,11 +78,11 @@
 
 |OBJECTIVES|AREA INSPECTION|ACCESSIBILITY|DATA COLLECTION|STORAGE CAPACITY|ECO-FRIENDLY|TOTAL|
 |----------|---------------|-------------|---------------|----------------|------------|-----|
-|AREA INSPECTION |*****|  1  |  0  |  1  |  -  |  **2**  |
-|ACCESSIBILITY   |  0  |*****|  0  |  1  |  -  |  **1**  |
-|DATA COLLECTION |  1  |  1  |*****|  1  |  -  |  **3**  |
-|STORAGE CAPACITY|  0  |  0  |  0  |*****|  -  |  **-**  |
-|ECO-FRIENDLY    |  0  |  0  |  0  |  0  |*****|  **-**  |
+|AREA INSPECTION |*****|  1  |  0  |  1  |  1  |  **3**  |
+|ACCESSIBILITY   |  0  |*****|  0  |  1  |  1  |  **2**  |
+|DATA COLLECTION |  1  |  1  |*****|  1  |  1  |  **4**  |
+|STORAGE CAPACITY|  0  |  0  |  0  |*****|  1  |  **1**  |
+|ECO-FRIENDLY    |  0  |  0  |  0  |  0  |*****|  **0**  |
 
 **_RANKING THE OBJECTIVES IN DECREASING ORDER OF THEIR IMPORTANCE, THE LIST IS AS FOLLOWS:_**
 
