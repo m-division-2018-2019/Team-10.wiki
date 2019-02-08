@@ -1,27 +1,36 @@
-# Introduction
+# INTRODUCTION.
 
-Gesture Based Robotics deals with robots which involve human-machine interaction - where a robot is controlled through hand movements.
-The robot takes inputs from your hand gestures and moves accordingly.
-• The user just needs to wear a gesture device which includes a sensor. 
-• The sensor will record the movement of hand in a specific direction which will result in the movement of the robot in    the  respective direction. 
-• The robot and the Gesture device are connected wirelessly via radio waves. 
-• The wireless communication enables the user to interact with the robot in a more friendly way. 
-• Thus, such gesture-based interfaces can not only substitute the common interface devices but can also be exploited to extend their functionality
+**GESTURE BASED ROBOTICS deals** with robots which involve human-machine interaction - _where a robot is **controlled through gestures** which are essentially hand movements._
 
-# Gesture controlled Robot for Military purpose
+_The robot takes inputs from the user's hand gestures and performs tasks accordingly._ This process undergoes in the following manner:
 
-The requirement for gesture controlled robots are on ascent for military purposes, which is called as Unmanned ground vehicles (UGVs). These robots are utilized to increase the warrior's capacity in an open territory. In the last few years, tremendous research is going on in various parts of the world to develop robots for military purposes
-The gesture control mode helps the soldier on war  field  to  control  the  robot  using  wireless  modem. Ultimately,  the  robot  will  be  controlled  by  hand  gestures which are tracked by the IMU.
+* The user just needs to wear a gesture recognizing device which contains a sensor which is an accelerometer.
+* The sensor will record the pattern of the gesture and will actuate the connected system to perform the task programmed for that particular gesture.
+* The robot and the gesture device are connected through wireless means which are radio waves.
+* The wireless communication enables the user to interact with the robot in a more friendly manner by providing the user more freedom to perform any type of physical action.
+* Thus, such gesture based interfaces can not only substitute the devices featuring conventional interfaces but can also be utilized to incorporate their functionality in various practical life applications.
+
+
+***
+
+
+# APPLICATIONS OF GESTURE BASED ROBOTICS IN REAL LIFE.
+
+## IN MILITARY:
+
+The requirement for gesture controlled robots are on ascent for military purposes, which are termed as **UNMANNED GROUND VEHICLES (UGVs).** These robots are utilized to enhance the combat potential of a warrior in open territory. From the past few years, extensive research is being performed in various parts of the world to develop robots for military purposes. The gesture enabled features helps the soldiers in war zones to remotely control the robots using wireless modems. Ultimately, the robots will be controlled by physical gestures which are tracked by the IMU. _This thus helps in **preserving human resources** and also as an advantage facilitates to **act more effectively and efficiently** thus giving out more productive results._
+
 ![](https://www.researchgate.net/profile/Mithileysh_Sathiyanarayanan/publication/265425730/figure/fig1/AS:669538215530504@1536641758430/Gloves-to-control-Unmanned-Ground-Vehicle_Q320.jpg)
 
-fig 1 Gesture based robot for military purpose
+_**Fig. 1 -** Gesture Controlled Robot for military applications._
 
-|Sl no|electrical components|mechanical components|working principle identified|links|
-|-----|---------------------|---------------------|----------------------------|-----|
-|1|ARDUINO MICROCONTROLLER|                       |arduino Uno (Atmega32) is fed with some set of code.|                                                                    |https://www.researchgate.net/publication/278158482_Unmanned_Ground_Vehicle_UG_thesis|
-|2|INERTIAL MEASUREMENT UNIT|                     |    This is a test platform built for testing and implementing sensor fusion algorithms for a flying robot under development                         |www.modularcircuits.com/blog
-|3|ZIGBEE RADIO MODEM |                           |It’s a computer system located at a 78XX ICS remote place away from the UGV which controls it ELECTROMAGNETIC COMPASS using keyboard                            |www.academia.edu/7933661/
-|4|78XX ICS|                                      |memory of computer system                            |
+|SERIAL NO.|ELECTRICAL COMPONENTS|MECHANICAL COMPONENTS|WORKING PRINCIPLE IDENTIFIED|LINKS|
+|----------|---------------------|---------------------|----------------------------|-----|
+|01.|ARDUINO MICROCONTROLLER|-|Arduino UNO (Atmega32) is fed with some set of code.|https://en.wikipedia.org/wiki/Arduino_Uno|
+|02.|INERTIAL MEASUREMENT UNIT|-|It's an electronic device that measures and reports a body's specific force, angular rate and sometimes the magnetic field surrounding the body, using a combination of accelerometers and gyroscopes, sometimes also magnetometers.|https://en.wikipedia.org/wiki/Inertial_measurement_unit|
+|03.|ZIGBEE RADIO MODEM|-|ZigBee is an IEE 802.15.4-based specification for a suite of high-level communication protocols used to create PANs with small, low-power digital radios, such as for home automation, medical device data collection, and other low-power, low-bandwidth needs, designed for small scale projects which needs wireless connection. Hence, ZigBee is a low-power, low data rate, and close proximity (i.e., Personal Area) wireless ad hoc network.|https://en.wikipedia.org/wiki/Zigbee#Device_types_and_operating_modes|
+|04.|78XX ICS|-|It is a family of self-contained fixed linear voltage regulator integrated circuits. It is commonly used in electronic circuits requiring a regulated power supply due to their ease-of-use and low cost.|https://www.instructables.com/id/78xx-Regulators-Ics/|
+
 |5|ELECTROMAGNETIC COMPASS |                      |provides direction for the robot to work based on the code assaigned                            |https://www.researchgate.net/publication/264120967/
 |6|MODULE GPS RECIEVER SYSTEM |                   |  to build a modular mobile robot that can navigate around its way using GPS.                           |www.robotshop.com ›
 |7|H-BRIDGE|                                      |  H bridge motor (driver) controllers are the most common circuit for many robotics hobbyists. Further H Bridge driver circuits are the initial step of getting started with robotics (how to make robots? build a robot, etc).                           |www.circuitsgallery.com
