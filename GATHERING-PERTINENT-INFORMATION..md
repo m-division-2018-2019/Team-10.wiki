@@ -75,6 +75,8 @@ This project is easy to make and use. Feel free to use any kind of servo or latc
 ctives: The goals and objectives of the project is to provide service to farmers by reducing their effort, time consumption and boosting the crop yield using available technologies with some innovation. The project aims at developing gestural interface to control the Flying Robot to reduce the human effort of using hand held remotes in control the Flying Robot. The aim of the project is to overcome many of the problems existing in the field of agriculture using gesture interfaced Flying Robot and motivating farmers to do agriculture which contributes to the economic growth not only at national level but also at global level, increase food production, increase exports of food products at global scale and supports in growth of sectors dependent on agriculture. 
 
 https://youtu.be/y-Xkcr064h0
+
+
 https://www.youtube.com/watch?v=kRxLP5BdPQI
 
 |Sl no|electrical components|mechanical components|working principle|
