@@ -78,6 +78,7 @@ https://youtu.be/y-Xkcr064h0
 https://www.youtube.com/watch?v=kRxLP5BdPQI
 
 |Sl no|electrical components|mechanical components|working principle|
+|-----|---------------------|---------------------|-----------------|
 |1|micro controller|                              |It provides automatic sequence or control of a system|
 |2|Sensor|                                        |It converts mechanical changes such as displacement into an electrical signals|
 |3|bluetooth module|                              |It is designed for transparent wireless serial connection setup|
