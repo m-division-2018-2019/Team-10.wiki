@@ -25,7 +25,7 @@
 
 ## NEED ANALYSIS:
 
-|SERIAL NO.|APPARENT QUESTIONS|FACILITATES THE DESIGNER IN|
+|SERIAL NO.|QUESTIONS SUCH AS|FACILITATES THE DESIGNER IN|
 |----------|------------------|---------------------------|
 |01.|What kind of examination parameters are you primarily concerned about?|DETERMINING CLIENT'S OBJECTIVES|
 |02.|How vast of an area are you going to inspect approximately?|DETERMINING CLIENT'S OBJECTIVES|
