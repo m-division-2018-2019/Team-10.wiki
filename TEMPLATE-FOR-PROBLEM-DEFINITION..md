@@ -13,11 +13,11 @@
 ***
 
 
-**_CLIENTS:_**
-* _PROF. KAUSHIK MALLIBHAT_
+**CLIENTS:**
+* **_PROF. KAUSHIK MALLIBHAT_**
 
-**_USERS:_**
-* _PROF. KAUSHIK MALLIBHAT_
+**USERS:**
+* **_PROF. KAUSHIK MALLIBHAT_**
 
 
 ***
@@ -31,6 +31,7 @@
 |02.|How vast of an area are you going to inspect approximately?|_DETERMINING CLIENT'S OBJECTIVES_|
 |03.|What kind of materials should be used to construct the instrument?|_DETERMINING CLIENT'S OBJECTIVES_|
 |04.|What should be the means of communication with the instrument?|_DETERMINING CLIENT'S OBJECTIVES_|
+|05.|What kind of power source should be considered for running the instrument?|_DETERMINING CLIENT'S OBJECTIVES_|
 |05.|What are the desirable dimensions of the instrument?|_IDENTIFYING CONSTRAINTS_|
 |06.|What should be the gross weight of the entire instrument?|_IDENTIFYING CONSTRAINTS_|
 |07.|What is your budget for the complete system?|_IDENTIFYING CONSTRAINTS_|
@@ -50,10 +51,10 @@
 |SERIAL NO.|OBSERVATION FROM LIT. SURVEY|IDENTIFIED REQUIREMENTS|
 |----------|----------------------------|-----------------------|
 |01.|Mostly the device should be able to fly easily and freely.|**Device should weigh between 250-500 grams.**|
-|02.|The device should have a user-friendly.|**A gesture operated interactive system is suitable.**|
-|02.|The device should be economically feasible.|**Cost of the device should not exceed Rs.5000.**|
-|03.|Device should capture clear pictures and footages of the area.|**High Definition cameras are an option.**|
-|04.|Device should be able to record a variety of data in a cycle.|**Device needs high memory storage capacity.**|
+|02.|The device should have a user-friendly control system.|**A gesture operated interactive system is suitable.**|
+|03.|The device should be economically feasible.|**Cost of the device should not exceed Rs.5000.**|
+|04.|Device should capture clear pictures and footages of the area.|**High Definition cameras are an option.**|
+|05.|Device should be able to record a variety of data in a cycle.|**Device needs high memory storage capacity.**|
 
 
 ***
@@ -69,17 +70,19 @@
 |02.|Device should be user-friendly and tough at the same time.|
 |03.|Device should capture clear images and videos.|
 |04.|Device requires high memory storage capacity to capture diverse data in one round.|
+|05.|Device should be a **_Green Device._**|
 
 ### 1.B: PRIORITIZE THE DESIGN OBJECTIVES:
 
 **_PAIR-WISE COMPARISON CHART (PCC):_**
 
-|OBJECTIVES|AREA INSPECTION|ACCESSIBILITY|DATA COLLECTION|STORAGE CAPACITY|TOTAL|
-|----------|---------------|-------------|---------------|----------------|-----|
-|AREA INSPECTION |*****|  1  |  0  |  1  |  **2**  | 
-|ACCESSIBILITY   |  0  |*****|  0  |  1  |  **1**  |
-|DATA COLLECTION |  1  |  1  |*****|  1  |  **3**  |
-|STORAGE CAPACITY|  0  |  0  |  0  |*****|  **0**  |
+|OBJECTIVES|AREA INSPECTION|ACCESSIBILITY|DATA COLLECTION|STORAGE CAPACITY|ECO-FRIENDLY|TOTAL|
+|----------|---------------|-------------|---------------|----------------|------------|-----|
+|AREA INSPECTION |*****|  1  |  0  |  1  |  -  |  **2**  |
+|ACCESSIBILITY   |  0  |*****|  0  |  1  |  -  |  **1**  |
+|DATA COLLECTION |  1  |  1  |*****|  1  |  -  |  **3**  |
+|STORAGE CAPACITY|  0  |  0  |  0  |*****|  -  |  **-**  |
+|ECO-FRIENDLY    |  0  |  0  |  0  |  0  |*****|  **-**  |
 
 **_RANKING THE OBJECTIVES IN DECREASING ORDER OF THEIR IMPORTANCE, THE LIST IS AS FOLLOWS:_**
 
@@ -89,30 +92,40 @@
 |**L2**|AREA INSPECTION|
 |**L3**|ACCESSIBILITY|
 |**L4**|STORAGE CAPACITY|
+|**L5**|ECO-FRIENDLY|
 
-Based on the information gathered through the interaction with client ,initial survey and completing phase 1.1 the problem definition is formulated as follows .
 
-### Problem definition version 1.1
-The machine is to be designed in such a way that it should capture images and videos by inspecting the specified area.
-It should be user friendly and also have high storage capacity.
+***
+
+
+_Based on the information gathered **through interaction with client, initial survey and identification of objectives** the problem definition is formulated as follows:_
+
+## PROBLEM DEFINITION (VERSION 1.1):
+
+> The instrument is to be designed in such a way that it should capture clear images and videos by inspecting the specified area. The instrument should be user-friendly, robust and should also have a high memory storage capacity.
  
-### 1.2 Identify constrains
-1.Weight of the machine should be between 250-500 grams.
-2.The frame size of the machine should be defined between 100mm-150mm.
-3.cost of the machine must be within Rs5000/-
+### 1.C: CONSTRAINTS:
 
- ### Problem definition version 1.2
-The machine is to be designed in such a way that it should capture images and videos by inspecting the specified area.
-It should be user friendly and also have high storage capacity.Weight of the machine should be between 250-500 grams.
-The frame size of the machine should be defined between 100mm-150mm and cost of the machine must be within Rs5000/-.
+01. Weight of the instrument should be **between 250-500 grams.**
+02. The frame size of the instrument should be defined **within 400mm x 400mm x 100mm.**
+03. Net cost of the instrument **_must be within Rs.5000._**
+04. The instrument should be **eco-friendly** also.
 
-### 1.3 Establish function
-1.It can survey the crops for the farmer periodically to their liking. 
-2.It provides clear images of the fields.
-3.It can perform all the agricultural tasks( soil quality,crop damage ,insect infestation)
- 
-### problem definition version 1.3
-The machine is to be designed in such a way that it should capture images and videos by inspecting the specified area.
-It should be user friendly and also have high storage capacity. Weight of the machine should be between 250-500 grams.
-The frame size of the machine should be defined between 100mm-150mm and cost of the machine must be within Rs5000/-.
-Machine can survey the crops periodically to their liking weekly or daily.It provides clear images of the fields and can perform all the agricultural tasks( soil quality,crop damage ,insect infestation).
+## PROBLEM DEFINITION (VERSION 1.2)
+
+> The instrument is to be designed in such a way that it should capture images and videos while inspecting the specified area. It should be user friendly and should also characterize high memory storage capacity to collect an appreciable amount of heterogeneous data. Weight of the instrument should be between 250-500 grams. The dimensions of the instrument should be restricted within 400mm x 400mm x 100mm cost of the machine must be within Rs. 5000 to ensure that it is economically feasible. The instrument should be eco-friendly also.
+
+### 1.D: FUNCTIONS OF THE INSTRUMENT:
+
+01. It can remotely and precisely supervise a large area for evaluation periodically according to the user's preference where human labor is not very efficient or where human interference can be potentially harmful.
+02. It provides clear images and videos of the fields.
+
+## PROBLEM DEFINITION (VERSION 1.3):
+
+> The instrument is to be designed in such a way that it should capture images and videos while inspecting the specified area. It should be user-friendly and should also characterize high memory storage capacity to collect an appreciable amount of heterogeneous data. Weight of the machine should be between 250-500 grams. The dimensions of the machine should be defined within 400mm x 400mm x 100mm and cost of the instrument must be within Rs. 5000 to ensure that it is economically feasible. The instrument should be eco-friendly too. The instrument can remotely supervise a large area for analysis periodically according to the user's will for attaining efficient and productive results. It provides clear images and videos of the fields.
+
+
+***
+
+
+# **_-- END --_**
