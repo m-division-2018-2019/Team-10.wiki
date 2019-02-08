@@ -27,20 +27,20 @@
 
 |SERIAL NO.|APPARENT QUESTIONS|FACILITATES THE DESIGNER IN|
 |----------|------------------|---------------------------|
-|01.|What kind of examination parameters are you primarily concerned about?|_DETERMINING CLIENT'S OBJECTIVES_|
-|02.|How vast of an area are you going to inspect approximately?|_DETERMINING CLIENT'S OBJECTIVES_|
-|03.|What kind of materials should be used to construct the instrument?|_DETERMINING CLIENT'S OBJECTIVES_|
-|04.|What should be the means of communication with the instrument?|_DETERMINING CLIENT'S OBJECTIVES_|
-|05.|What kind of power source should be considered for running the instrument?|_DETERMINING CLIENT'S OBJECTIVES_|
-|05.|What are the desirable dimensions of the instrument?|_IDENTIFYING CONSTRAINTS_|
-|06.|What should be the gross weight of the entire instrument?|_IDENTIFYING CONSTRAINTS_|
-|07.|What is your budget for the complete system?|_IDENTIFYING CONSTRAINTS_|
-|08.|What should be the range of the instrument?|_IDENTIFYING CONSTRAINTS_|
-|09.|What kind of observations should the instrument be capable of making?|_ESTABLISHING FUNCTIONS_|
-|10.|Does the instrument have to be movable?|_ESTABLISHING FUNCTIONS_|
-|11.|Should the instrument feature built-in customized surveillance functions?|_ESTABLISHING FUNCTIONS_|
-|12.|Should the instrument share the records in real time or store them in a memory unit?|_ESTABLISHING FUNCTIONS_|
-|13.|Should the instrument be designed for prolonged and robust use in all weather conditions?|_ESTABLISHING FUNCTIONS_|
+|01.|What kind of examination parameters are you primarily concerned about?|DETERMINING CLIENT'S OBJECTIVES|
+|02.|How vast of an area are you going to inspect approximately?|DETERMINING CLIENT'S OBJECTIVES|
+|03.|What kind of materials should be used to construct the instrument?|DETERMINING CLIENT'S OBJECTIVES|
+|04.|What should be the means of communication with the instrument?|DETERMINING CLIENT'S OBJECTIVES|
+|05.|What kind of power source should be considered for running the instrument?|DETERMINING CLIENT'S OBJECTIVES|
+|05.|What are the desirable dimensions of the instrument?|IDENTIFYING CONSTRAINTS|
+|06.|What should be the gross weight of the entire instrument?|IDENTIFYING CONSTRAINTS|
+|07.|What is your budget for the complete system?|IDENTIFYING CONSTRAINTS|
+|08.|What should be the range of the instrument?|IDENTIFYING CONSTRAINTS|
+|09.|What kind of observations should the instrument be capable of making?|ESTABLISHING FUNCTIONS|
+|10.|Does the instrument have to be movable?|ESTABLISHING FUNCTIONS|
+|11.|Should the instrument feature built-in customized surveillance functions?|ESTABLISHING FUNCTIONS|
+|12.|Should the instrument share the records in real time or store them in a memory unit?|ESTABLISHING FUNCTIONS|
+|13.|Should the instrument be designed for prolonged and robust use in all weather conditions?|ESTABLISHING FUNCTIONS|
 
 
 ***
@@ -127,5 +127,3 @@ _Based on the information gathered **through interaction with client, initial su
 
 ***
 
-
-# **_-- END --_**
