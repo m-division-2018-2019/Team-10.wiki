@@ -114,42 +114,81 @@ https://youtu.be/y-Xkcr064h0 https://www.youtube.com/watch?v=kRxLP5BdPQI
 ## CITATIONS:
 
 **[01.]**: Publication - **GESTURE BASED ROBOTICS FOR MILITARY PURPOSE** (Report by Dept. Of ECE, Rajiv Gandhi Institute of Technology, Bangalore, India.)
+
 **[02.]**: Pololu - _Arduino_ **UNO**.
+
 **[03.]**: Wikipedia - **Inertial Measurement Unit**.
+
 **[04.]**: Wikipedia - **Zigbee (Device types and Operating Modes.)**
+
 **[05.]**: Instructables - **78XX Regulators ICS**.
+
 **[06.]**: Wikipedia - **Earth Inductor Compass**.
+
 **[07.]**: Wikipedia - **Global Positioning System**.
+
 **[08.]**: Wikipedia - **H - Bridge**.
+
 **[09.]**: Wikipedia - **Lithium - ion Battery**.
+
 **[10.]**: StackExchange - _**How does an FTDI chip work?**_
+
 **[11.]**: Wikipedia - **Webcam**.
+
 **[12.]**: Elprocus - **Infrared (IR) Sensor - Circuit and Working**.
+
 **[13.]**: Wikipedia - **Servomotor**.
+
 **[14.]**: Wikipedia - **DC Motor**.
+
 **[15.]**: Robokits - _Raspberry Pi_ - ** 1 Model A+**.
+
 **[16.]**: The Pi Hut - **Skywriter HAT**.
+
 **[17.]**: Elprocus - **Infrared (IR) Sensor - Circuit and Working**.
+
 **[18.]**: Wikipedia - **Bipolar Junction Transistor**.
+
 **[19.]**: Wikipedia - **Resistor**.
+
 **[20.]**: Wikipedia - **Resistor**.
+
 **[21.]**: SparkFun - **RGB and Gesture Sensor - _APDS-9960_**.
+
 **[22.]**: Pololu - _Arduino_ **UNO**.
+
 **[23.]**: SparkFun - _LED_ - **RGB Diffused Common Cathode**.
+
 **[24.]**: RhydoLABZ - **16x2 Character LCD STN - _White on Blue_**.
+
 **[25.]**: SparkFun Education - _**What is Jumper Wire?**_.
+
 **[26.]**: Wikipedia - **Resistor**.
+
 **[27.]**: Wikipedia - **Resistor**.
+
 **[28.]**: Wikipedia - **Microcontroller**.
+
 **[29.]**: Wikipedia - **Sensor**.
+
 **[30.]**: iTEAD - **Serial Port Bluetooth Module _(Master/Slave)_ : _HC-05_**.
+
 **[31.]**: Oscarliang - **Flight Controller**.
+
 **[32.]**: Wikipedia - **GPS Navigation Device**.
+
 **[33.]**: Wikipedia - **Power Module**.
+
 **[34.]**: Wikipedia - **Telemetry**.
+
 **[35.]**: Wikipedia - **Electronic Speed Control**.
+
 **[36.]**: Wikipedia - **Brushless DC Electric Motor**.
+
 **[37.]**: Wikipedia - **Propeller**.
+
 **[38.]**: Wikipedia - **Electric Battery**.
+
 **[39.]**: Wikipedia - **Transceiver**.
+
 **[40.]**: Wikipedia - **Distribution Board**.
