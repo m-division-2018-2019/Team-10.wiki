@@ -87,23 +87,13 @@ Gesture recognition uses variety of different systems in order to process the de
 
 ## IN AGRICULTURE:
 
-The goals and objectives of the project is to provide service to farmers by reducing their effort, time consumption and boosting the crop yield using available technologies with some innovation. The project aims at developing gestural interface to control the Flying Robot to reduce the human effort of using hand held remotes in control the Flying Robot. The aim of the project is to overcome many of the problems existing in the field of agriculture using gesture interfaced Flying Robot and motivating farmers to do agriculture which contributes to the economic growth not only at national level but also at global level, increase food production, increase exports of food products at global scale and supports in growth of sectors dependent on agriculture.
+The goals and objectives of the project is to provide service to farmers by reducing their effort, time consumption and boosting the crop yield using available technologies with some innovation. The project aims at developing gestural interface to control the flying robot to reduce the human effort of using hand held remotes to control the flying robot. The aim of the project is to overcome many of the problems existing in the field of agriculture using gesture interfaced flying robot and motivating farmers to do agriculture which contributes to the economic growth not only at national level but also at global level, increase food production, increase exports of food products at global scale and supports in growth of sectors dependent on agriculture.
 
 https://youtu.be/y-Xkcr064h0 https://www.youtube.com/watch?v=kRxLP5BdPQI
 
-
-|Sl no|electrical components|mechanical components|working principle|
-|-----|---------------------|---------------------|-----------------|
-|1|micro controller|                              |It provides automatic sequence or control of a system|
-|2|Sensor|                                        |It converts mechanical changes such as displacement into an electrical signals|
-|3|bluetooth module|                              |It is designed for transparent wireless serial connection setup|
-|4|flight controller|                             |It detects the orientation changes of drone and also receives commands in order to keep quadcopter in air|
-|5|GPS module|                                    |This module will help you to follow the way point| 
-|6|power module|                                  |It is used to power the flight controller|
-|7|telemetry|                                     |For dual communication|
-|8|electronic speed controller|                   |used for controlling the speed of the BLDC motor|
-|9|                       |motor|                 |BLDC motor|
-|10| |propeller|                                  |It converts rotational motion into thrust|
-|11|battery|                                      |used as power source|
-|12|transmitter and receiver|                     |Transmitter converts electrical signals into radio waves and receiver does the opposite job of the transmitter|
- |13|power distribution board| |It will distribute battery voltage|
+|SERIAL NO.|ELECTRICAL COMPONENTS|MECHANICAL COMPONENTS|WORKING PRINCIPLE IDENTIFIED|LINKS|
+|----------|---------------------|---------------------|----------------------------|-----|
+|**01.**|**MICRO CONTROLLER**|**----**|It's a small computer on a single integrated circuit. It contains one or more CPUs (processor cores) along with memory and programmable input/output peripherals. It's used in automatically controlled products and devices.|https://en.wikipedia.org/wiki/Microcontroller [28]|
+|**02.**|**SENSOR**|**----**|It's a device, module, or subsystem whose purpose is to detect events or changes in its environment and send the information to other electronics, frequently a computer processor.|https://en.wikipedia.org/wiki/Sensor [29]|
+|**03.**|**BLUETOOTH MODULE**|**----**|It's an easy to use Bluetooth SPP(Serial Port Protocol) module, designed for transparent wireless serial connection setup|https://www.itead.cc/wiki/Serial_Port_Bluetooth_Module_(Master/Slave)_:_HC-05 [30]|
+|**04.**|**FLIGHT CONTROLLER BOARD**|**----**|It's a circuit board with sensors that detects orientation changes of the air-borne drone. It also receives user commands, and controls the motors in order to keep the drone in the air.|https://oscarliang.com/best-flight-controller-quad-hex-copter/ [31]|
