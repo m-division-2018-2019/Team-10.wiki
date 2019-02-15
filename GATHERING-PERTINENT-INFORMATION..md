@@ -93,8 +93,7 @@ https://youtu.be/y-Xkcr064h0 https://www.youtube.com/watch?v=kRxLP5BdPQI
 
 |SERIAL NO.|ELECTRICAL COMPONENTS|MECHANICAL COMPONENTS|WORKING PRINCIPLE IDENTIFIED|LINKS|
 |----------|---------------------|---------------------|----------------------------|-----|
-|**01.**|**MICRO CONTROLLER.**|**-----**|It's _a **small computer** on a **single integrated circuit.**_ It contains _one or more **CPUs (processor cores)** along with **memory** and **programmable input/output peripherals.**_ It's 
-used in _**automatically controlled** products and devices._|https://en.wikipedia.org/wiki/Microcontroller **[28]**|
+|**01.**|**MICRO CONTROLLER.**|**-----**|It's _a **small computer** on a **single integrated circuit.**_ It contains _one or more **CPUs (processor cores)** along with **memory** and **programmable input/output peripherals.**_ It's used in _**automatically controlled** products and devices._|https://en.wikipedia.org/wiki/Microcontroller **[28]**|
 |**02.**|**SENSOR.**|**-----**|It's _a device, module, or subsystem whose purpose is **to detect events or changes in its environment** and **send the information to other electronics**, frequently a **computer processor.**_|https://en.wikipedia.org/wiki/Sensor **[29]**|
 |**03.**|**BLUETOOTH MODULE.**|**-----**|It's an easy to use _**Bluetooth SPP(Serial Port Protocol)** module, designed for **transparent wireless serial connection** setup._|https://www.itead.cc/wiki/Serial_Port_Bluetooth_Module_(Master/Slave)_:_HC-05 **[30]**|
 |**04.**|**FLIGHT CONTROLLER BOARD.**|**-----**|It's a _circuit board with sensors that **detects orientation changes of the air-borne drone.**_ It also _receives **user commands**, and **controls the motors** in order to keep the drone in the air._|https://oscarliang.com/best-flight-controller-quad-hex-copter/ **[31]**|
