@@ -26,21 +26,20 @@
 ## NEED ANALYSIS:
 
 |SERIAL NO.|QUESTIONS SUCH AS|FACILITATES THE DESIGNER IN|
-|----------|------------------|---------------------------|
-|01.|What kind of examination parameters are you primarily concerned about?|DETERMINING CLIENT'S OBJECTIVES|
-|02.|How vast of an area are you going to inspect approximately?|DETERMINING CLIENT'S OBJECTIVES|
-|03.|What kind of materials should be used to construct the instrument?|DETERMINING CLIENT'S OBJECTIVES|
-|04.|What should be the means of communication with the instrument?|DETERMINING CLIENT'S OBJECTIVES|
-|05.|What kind of power source should be considered for running the instrument?|DETERMINING CLIENT'S OBJECTIVES|
-|05.|What are the desirable dimensions of the instrument?|IDENTIFYING CONSTRAINTS|
-|06.|What should be the gross weight of the entire instrument?|IDENTIFYING CONSTRAINTS|
-|07.|What is your budget for the complete system?|IDENTIFYING CONSTRAINTS|
-|08.|What should be the range of the instrument?|IDENTIFYING CONSTRAINTS|
-|09.|What kind of observations should the instrument be capable of making?|ESTABLISHING FUNCTIONS|
-|10.|Does the instrument have to be movable?|ESTABLISHING FUNCTIONS|
-|11.|Should the instrument feature built-in customized surveillance functions?|ESTABLISHING FUNCTIONS|
-|12.|Should the instrument share the records in real time or store them in a memory unit?|ESTABLISHING FUNCTIONS|
-|13.|Should the instrument be designed for prolonged and robust use in all weather conditions?|ESTABLISHING FUNCTIONS|
+|----------|-----------------|---------------------------|
+|**01.**|What _**form**_ of robot do you need?|**Determining Client's _Objectives_**|
+|**02.**|Should the robot be _**robust**_ and having _**high endurance**_?|**Determining Client's _Objectives_**|
+|**03.**|What type of _**power source**_ should the robot have?|**Determining Client's _Objectives_**|
+|**04.**|In what all _**environments**_ will the robot operate?|**Determining Client's _Objectives_**|
+|**05.**|What are the preferable _**dimensions**_ of the robot?|**Identifying _Constraints_**|
+|**06.**|How much should the robot _**weigh**_ grossly?|**Identifying _Constraints_**|
+|**07.**|What is the _**range of operation**_ of the robot?|**Identifying _Constraints_**|
+|**08.**|What is the _**deadline**_ for completion and delivery of the robot?|**Identifying _Constraints_**|
+|**09.**|What is the robot's _**primary task**_?|**Establishing _Functions_**|
+|**10.**|What should be the _**means of communication**_ with the robot?|**Establishing _Functions_**|
+|**11.**|Should the robot be _**able to move**_? If so, then _**how should it move**_?|**Establishing _Functions_**|
+|**12.**|Should the robot feature any _**output**_ or _**response**_ mechanism?|**Establishing _Functions_**|
+|**13.**|Should there be any mechanism to _**monitor the robot's vitals**_?|**Establishing _Functions_**|
 
 
 ***
