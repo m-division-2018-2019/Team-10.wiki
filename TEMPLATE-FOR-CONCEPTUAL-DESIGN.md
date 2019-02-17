@@ -16,3 +16,41 @@ List the inputs ,outputs of the system and represent black box model
 ## Glass box representation 
 
 
+
+list the function of the system 
+
+
+
+
+
+
+
+
+write the glass box representation of the system in terms of functional     (requirements in the system with respect to user action)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Morphological chart
+|sl no|function|mean 1|mean 2|mean 3|mean 4|
+|-----|--------|------|------|------|------|
+|1|
+|2|
+|3|
+|4|
+
