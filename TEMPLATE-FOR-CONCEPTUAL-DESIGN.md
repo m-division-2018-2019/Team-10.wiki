@@ -47,10 +47,11 @@ write the glass box representation of the system in terms of functional     (req
 
 
 Morphological chart
+
+
 |sl no|function|mean 1|mean 2|mean 3|mean 4|
 |-----|--------|------|------|------|------|
-|1|
-|2|
-|3|
-|4|
-
+|1    |
+|2    |
+|3    |
+|4    |
