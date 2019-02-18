@@ -4,10 +4,10 @@
 
 |SERIAL NO.|ROLL NO.|USN|NAME|
 |----------|--------|---|----|
-|01.|1349|01FE18BEE030|**DIPANGSHUMAN**|
-|02.|1353|01FE18BEE034|**INDRANI V.**|
-|03.|1355|01FE18BEE036|**K.V.SAMPRITA**|
-|04.|1363|01FE18BEC134|**RASHMI S.**|
+|**01.**|1349|01FE18BEE030|**DIPANGSHUMAN**|
+|**02.**|1353|01FE18BEE034|**INDRANI V.**|
+|**03.**|1355|01FE18BEE036|**K.V.SAMPRITA**|
+|**04.**|1363|01FE18BEC134|**RASHMI S.**|
 
 
 ***
@@ -49,11 +49,11 @@
 
 |SERIAL NO.|OBSERVATION FROM LIT. SURVEY|IDENTIFIED REQUIREMENTS|
 |----------|----------------------------|-----------------------|
-|01.|Mostly the device should be able to fly easily and freely.|**Device should weigh between 250-500 grams.**|
-|02.|The device should have a user-friendly control system.|**A gesture operated interactive system is suitable.**|
-|03.|The device should be economically feasible.|**Cost of the device should not exceed Rs.5000.**|
-|04.|Device should capture clear pictures and footages of the area.|**High Definition cameras are an option.**|
-|05.|Device should be able to record a variety of data in a cycle.|**Device needs high memory storage capacity.**|
+|**01.**|For wide ranged photography the robot should _**function on air**_.|Robot should be capable of _**flying**_ at _**greater heights.**_|
+|**02.**|_**Wireless**_ interaction with the robot is required _**without using any conventional remote control**_ systems.|A _**gesture operated**_ interactive system is suitable.**|
+|**03.**|Robot should be _**economically feasible.**_|Cost of the device should not exceed _**Rs. 5000.**_|
+|**04.**|Robot should capture _**colored pictures with clarity.**_|_**Color**_ camera with _**good resolution**_ is needed.**|
+|**05.**|_**Prolonged and continuous**_ operation is imminent.|Robot needs _**high battery and memory backup**_ with _**tough and stable**_ design.|
 
 
 ***
@@ -65,30 +65,33 @@
 
 |SERIAL NO.|OBJECTIVES|
 |----------|----------|
-|01.|Device needs to inspect a specific region in different situations.|
-|02.|Device should be user-friendly and tough at the same time.|
-|03.|Device should capture clear images and videos.|
-|04.|Device requires high memory storage capacity to capture diverse data in one round.|
+|**01.**|**WIDE RANGED** PHOTOGRAPHY.|
+|**02.**|**WIRELESS COMMUNICATION** WITH **NON-CONVENTIONAL** REMOTE CONTROL.|
+|**03.**|**BUDGET.**|
+|**04.**|**CLEAR AND COLORED** PHOTOS.|
+|**05.**|**GOOD** MEMORY AND **ENDURANCE.**|
 
 ### 1.B: PRIORITIZE THE DESIGN OBJECTIVES:
 
 **_PAIR-WISE COMPARISON CHART (PCC):_**
 
-|OBJECTIVES|AREA INSPECTION|ACCESSIBILITY|DATA COLLECTION|STORAGE CAPACITY|TOTAL|
-|----------|---------------|-------------|---------------|----------------|-----|
-|AREA INSPECTION |*****|  1  |  0  |  1  |  **2**  |
-|ACCESSIBILITY   |  0  |*****|  0  |  1  |  **1**  |
-|DATA COLLECTION |  1  |  1  |*****|  1  |  **3**  |
-|STORAGE CAPACITY|  0  |  0  |  0  |*****|  **0**  |
+|OBJECTIVES|WIDE RANGED PHOTOGRAPHY|WIRELESS AND NON-CONVENTIONAL REMOTE CONTROL|BUDGET|CLEAR AND COLORED PICTURES|GOOD MEMORY AND ENDURANCE|TOTAL|
+|----------|-----------------------|--------------------------------------------|------|--------------------------|-------------------------|-----|
+|**WIDE RANGED PHOTOGRAPHY**                     |*****|  1  |  1  |  0  |  1  |  **3**  |
+|**WIRELESS AND NON-CONVENTIONAL REMOTE CONTROL**|  0  |*****|  1  |  0  |  1  |  **2**  |
+|**BUDGET**                                      |  0  |  1  |*****|  0  |  0  |  **1**  |
+|**CLEAR AND COLORED PICTURES**                  |  1  |  1  |  1  |*****|  1  |  **4**  |
+|**GOOD MEMORY AND ENDURANCE**                   |  0  |  1  |  1  |  1  |*****|  **3**  |
 
-**_RANKING THE OBJECTIVES IN DECREASING ORDER OF THEIR IMPORTANCE, THE LIST IS AS FOLLOWS:_**
+**RANKING THE OBJECTIVES IN _DECREASING ORDER_ OF THEIR IMPORTANCE, THE LIST IS AS FOLLOWS:**
 
 |PRIORITY LEVEL|OBJECTIVES|
 |--------------|----------|
-|**L1**|DATA COLLECTION|
-|**L2**|AREA INSPECTION|
-|**L3**|ACCESSIBILITY|
-|**L4**|STORAGE CAPACITY|
+|_**L1**_|**CLEAR AND COLORED** PICTURES.|
+|_**L2**_|**WIDE RANGED** PHOTOGRAPHY.|
+|_**L3**_|**GOOD** MEMORY AND **ENDURANCE.**|
+|_**L4**_|**WIRELESS** AND **NON-CONVENTIONAL** REMOTE CONTROL.|
+|_**L5**_|**BUDGET.**|
 
 
 ***
