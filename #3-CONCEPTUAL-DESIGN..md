@@ -37,19 +37,15 @@ https://github.com/m-division-2018-2019/Team-10/blob/master/B_BOX_REP.PNG
 
 ### List the functions of the system:
 
-**01.** _**DIG**_ - _**A hole**_ of a general size to fit almost all types of seeds.
+**01.** _**SOW SEEDS**_ - _**Sow seeds**_ of almost all types by _**digging**_ - _**a hole**_ of a suitable size which can _**accommodate by and large all sorts of seeds,**_ _**inserting**_ - the seeds _**one by one**_ in to the hole, _**filling**_ - _**the hole**_ after inserting the seed, and, _**water**_ - _**the seed**_ a little bit.
 
-**02.** _**INSERT**_ - Seeds _**one at a time**_ in to the hole.
+**03.** _**GESTURE OPERATION**_ - _**Recognize the gestures**_ produced by the user and _**perform the corresponding task.**_
 
-**03.** _**FILL**_ - _**The hole**_ after putting the seed inside the hole.
+**02.** _**COMMUNICATE**_ - _**Receive**_ instructions via _**gestures,**_ _**capture**_ surroundings using _**a camera**_ and _**broadcast**_ the same using a _**transceiver.**_
 
-**04.** _**WATER**_ - _**The seed**_ a little bit.
+**03.** _**MOVEMENT**_ - _**Traverse**_ across the region to _**sow**_ the seeds using _**4 basic directions to move.**_
 
-**05.** _**BROADCAST**_ - _**What's happening around**_ and/or _**its actions**_ to accordingly monitor it.
-
-**06.** _**COMMUNICATE**_ - _**Receive**_ instructions via _**gestures,**_ _**capture**_ surroundings using _**a camera**_ and _**broadcast**_ the same using a _**transceiver.**_
-
-**07.** _**MOVEMENT**_ - _**Traverse**_ across the region to _**sow**_ the seeds.
+**03.** _**BROADCAST**_ - _**What's happening around**_ and/or _**its actions**_ to accordingly monitor it.
 
 
 ***
