@@ -3,7 +3,7 @@
 > Design a robot that will _**sow all types of seeds.**_ The robot should be an _**all-terrain machine**_ that will work in all types of grounds. The robot should have a _**long range, wireless and non-conventional**_ remote control system. The complete robot should not cost more than _**Rs. 5000.**_ The robot should _**work for a long time**_ in one cycle and should have a _**robust design**_ to handle all physical situations easily. The _**dimensions**_ of the robot should not exceed _**1m x 0.3m x 0.3m**_ (L x B x H). The robot should be completed _**within 4th MAY 2019.**_ The robot should have a _**min. operational range of 3 meters.**_ The robot should feature _**separate compartments**_ for seeds and water and a separate body performing the sowing. The robot should _**perform**_ the following tasks:
 * _**DIG**_ - _**A hole**_ of a general size to fit almost all types of seeds.
 
-* _**INSERT**_ - Seeds _**one at a time**_ in to the hole.
+* _**INSERT**_ - Seeds in to the hole.
 
 * _**BROADCAST**_ - _**What's happening around**_ and/or _**its actions**_ to accordingly monitor it.
 
