@@ -20,7 +20,7 @@ List the _**inputs**_ and _**outputs**_ of the system and represent _**BLACK BOX
 |SERIAL NO.|INPUTS|OUTPUTS|
 |----------|------|-------|
 |**01.**|_**ELECTRICITY**_ -> **[Energy]**|_**Rotation**_ of Wheels, _**Rectilinear movement**_ of Robot and _**Dissipated**_ Heat. -> **[Energy]**|
-|**02.**|_**SEEDS**_ and _**WATER**_ -> **[Material]**|_**Seeds**_ and _**Water**_. -> **[Material]**|
+|**02.**|_**SEEDS**_ -> **[Material]**|_**Seeds**_ and_. -> **[Material]**|
 |**03.**|_**GESTURES**_ -> **[Data]**|_**Digital signals**_ to Arduino micro-controller. -> **[Data]**|
 
 https://github.com/m-division-2018-2019/Team-10/blob/master/B_BOX_REP.PNG
@@ -74,5 +74,5 @@ Write the _**GLASS BOX**_ representation of the system in terms of _**functional
 |-----|--------|------|------|------|------|
 |1    |digging hole|tillage|chisel plough |drill|trowel|
 |2    |sowing seeds|through belt drives|herd feeder|hopper|sieve outlet|
-|3    |watering|.|
+
 
