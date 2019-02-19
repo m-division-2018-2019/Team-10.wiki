@@ -67,12 +67,12 @@ Write the _**GLASS BOX**_ representation of the system in terms of _**functional
 
 
 
-Morphological chart
+**Morphological chart**
 
 
 |sl no|function|mean 1|mean 2|mean 3|mean 4|
 |-----|--------|------|------|------|------|
-|1    |
-|2    |
-|3    |
-|4    |
+|1    |digging hole|tillage|chisel plough |drill|trowel|
+|2    |sowing seeds|through belt drives|herd feeder|hopper|sieve outlet|
+|3    |watering|.|
+
