@@ -12,6 +12,9 @@
 * _**BROADCAST**_ - _**What's happening around**_ and/or _**its actions**_ to accordingly monitor it.
 
 
+***
+
+
 List the _**inputs**_ and _**outputs**_ of the system and represent _**BLACK BOX MODEL**_:
 
 
@@ -25,22 +28,32 @@ List the _**inputs**_ and _**outputs**_ of the system and represent _**BLACK BOX
 |**03.**|_**GESTURES**_ -> **[Data]**|_**Digital signals**_ to Arduino micro-controller. -> **[Data]**|
 
 
+***
 
 
-## Glass box representation 
+## GLASS BOX REPRESENTATION:
+
+### List the functions of the system:
+
+1. _**DIG**_ - _**A hole**_ of a general size to fit almost all types of seeds.
+
+2. _**INSERT**_ - Seeds _**one at a time**_ in to the hole.
+
+3. _**FILL**_ - _**The hole**_ after putting the seed inside the hole.
+
+4. _**WATER**_ - _**The seed**_ a little bit.
+
+5. _**BROADCAST**_ - _**What's happening around**_ and/or _**its actions**_ to accordingly monitor it.
+
+6. _**COMMUNICATE**_ - _**Receive**_ instructions via _**gestures,**_ _**capture**_ surroundings using _**a camera**_ and _**broadcast**_ the same using a _**transceiver.**_
+
+7. _**MOVEMENT**_ - _**Traverse**_ across the region to _**sow**_ the seeds.
 
 
-
-list the function of the system 
-
+***
 
 
-
-
-
-
-
-write the glass box representation of the system in terms of functional     (requirements in the system with respect to user action)
+Write the _**GLASS BOX**_ representation of the system in terms of functional blocks (requirements in the system with respect to user actions.)
 
 
 
