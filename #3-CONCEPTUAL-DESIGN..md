@@ -5,10 +5,6 @@
 
 * _**INSERT**_ - Seeds _**one at a time**_ in to the hole.
 
-* _**FILL**_ - _**The hole**_ after putting the seed inside the hole.
-
-* _**WATER**_ - _**The seed**_ a little bit.
-
 * _**BROADCAST**_ - _**What's happening around**_ and/or _**its actions**_ to accordingly monitor it.
 
 
