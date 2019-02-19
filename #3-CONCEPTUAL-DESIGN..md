@@ -23,6 +23,7 @@ List the _**inputs**_ and _**outputs**_ of the system and represent _**BLACK BOX
 |**02.**|_**SEEDS**_ -> **[Material]**|_**Seeds**_ and_. -> **[Material]**|
 |**03.**|_**GESTURES**_ -> **[Data]**|_**Digital signals**_ to Arduino micro-controller. -> **[Data]**|
 
+##BLACK BOX REPRESENTATION:
 https://github.com/m-division-2018-2019/Team-10/blob/master/B_BOX_REP.PNG
 
 
