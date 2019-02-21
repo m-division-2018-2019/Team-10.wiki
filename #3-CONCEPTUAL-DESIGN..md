@@ -29,7 +29,7 @@ List the _**inputs**_ and _**outputs**_ of the system and represent _**BLACK BOX
 
 ![](https://github.com/m-division-2018-2019/Team-10/blob/master/B_BOX_REP.PNG)
 
-https://github.com/m-division-2018-2019/Team-10/blob/master/B_BOX_REP.PNG
+
 
 
 ***
