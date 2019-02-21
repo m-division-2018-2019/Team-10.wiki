@@ -2,10 +2,10 @@ Component Hierarchy.
 Subsystem 1
 |Interactions|subsystem 2|subsystem 3|
 |------------|-----------|-----------|
-|Energy interaction|
-|Data interaction|
-|Material interaction|
-|Spacial interaction|
+|Energy interaction|     |           |
+|Data interaction|       |           |
+|Material interaction|   |           |
+|Spacial interaction|    |           |
 
 
 Explanation
