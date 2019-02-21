@@ -78,4 +78,14 @@ Write the _**GLASS BOX**_ representation of the system in terms of _**functional
 |1    |digging hole|tillage|chisel plough |drill|trowel|
 |2    |sowing seeds|through belt drives|herd feeder|hopper|sieve outlet|
 
+Concept design
+
+design 1
+
+|sl.no|components|
+
+
+
+
+
 
