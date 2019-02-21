@@ -1,3 +1,27 @@
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/New%20Microsoft%20Word%20Document%20(3).docx)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
