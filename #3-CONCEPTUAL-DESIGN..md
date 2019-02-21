@@ -86,6 +86,12 @@ design 1
 
 ![](https://github.com/m-division-2018-2019/Team-10/blob/master/concept.jpg)
 
+Design 2
+
+|sl.no|components|
+
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/con1.jpg)
+
 
 
 
