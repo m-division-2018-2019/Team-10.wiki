@@ -15,7 +15,10 @@ Explanation
 
 Subsystem 2
 
+
+
 |Interactions|subsystem 1|subsystem 3|
+|------------|-----------|-----------|
 |Energy interaction|     |           |
 |Data interaction|       |           |
 |Material interaction|   |           |
@@ -29,8 +32,11 @@ Explanation
 
 
 Subsystem 3
+ 
+
 
 |Interactions|subsystem 1|subsystem  2|
+|------------|-----------|------------|
 |Energy interaction|     |            |
 |Data interaction|       |            |
 |Material interaction|   |            |
