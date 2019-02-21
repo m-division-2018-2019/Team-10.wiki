@@ -84,6 +84,8 @@ design 1
 
 |sl.no|components|
 
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/concept.jpg)
+
 
 
 
