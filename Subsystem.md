@@ -5,6 +5,9 @@
 Component Hierarchy.
 
 
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/COMPONENT1.png)
+
+
 
 
                    
