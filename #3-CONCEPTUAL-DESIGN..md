@@ -108,7 +108,7 @@ Justifications:
 
 |Design Idea no.|Objective|score given|Justification|
 |---------------|---------|-----------|-------------|
-|1|             |Sowing seeds|        |             |
+|1             |Sowing seeds|        |             |
 |               |All Terrain |        |             |
 |               |Good storage|        |             |
 |               | Cost       |        |             |
@@ -118,7 +118,7 @@ Justifications:
 
 |Design Idea no.|Objective|score given|Justification|
 |---------------|---------|-----------|-------------|
-|2|             |Sowing seeds|        |             |
+|2             |Sowing seeds|        |             |
 |               | All Terrain|        |             |
 |               | Good storage|        |             |
 |               | Cost        |        |             |
@@ -127,7 +127,7 @@ Justifications:
 
 |Design Idea no.|Objective|score given|Justification|
 |---------------|---------|-----------|-------------|
-|3|             |Sowing seeds|        |             |
+|3            |Sowing seeds|        |             |
 |               | All Terrain|        |             |
 |               | Good storage|        |             |
 |               | Cost|        |             |
@@ -136,7 +136,7 @@ Justifications:
 
 |Design Idea no.|Objective|score given|Justification|
 |---------------|---------|-----------|-------------|
-|4|             |Sowing seeds|        |             |
+|4             |Sowing seeds|        |             |
 |               | All Terrain|        |             |
 |               |  Good storage|        |             |
 |               | Cost|        |             |
