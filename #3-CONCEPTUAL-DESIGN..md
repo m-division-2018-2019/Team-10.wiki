@@ -106,7 +106,10 @@ design 1
 
 Design 2
 
+
 |sl.no|components|
+|1|belt drives|
+|2|mini plough|
 
 ![](https://github.com/m-division-2018-2019/Team-10/blob/master/con1.jpg)
 
@@ -121,6 +124,7 @@ Design 3
 
 Design 4:
 |sl.no|components|
+|-----|----------|
 |1|hopper|
 |2|mini drill|
 |3|tracks|
