@@ -183,7 +183,7 @@ The best concept selected is - 4
 |3            |Sowing seeds| +  |includes multiple ploughs with incorporated channels for inserting seeds   |
 |               | All Terrain|   -     |      includes thin wheel wheels       |
 |               | Good storage|   -     |      includes thin rectangular compartment       |
-|               | Cost|        |    +         | simple design
+|               | Cost|       +         | simple design|
 |               | Wireless communication|  -      |       bluetooth is better than nfc      |
 
 
