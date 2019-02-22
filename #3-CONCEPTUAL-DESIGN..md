@@ -59,6 +59,11 @@ Write the _**GLASS BOX**_ representation of the system in terms of _**functional
 ![](https://github.com/m-division-2018-2019/Team-10/blob/master/glass%20box.PNG)
 
 
+Flow chart
+
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/flowchart.PNG)
+
+
 
 
 
