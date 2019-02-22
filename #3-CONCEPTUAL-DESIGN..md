@@ -86,6 +86,8 @@ Concept design
 design 1
 
 |sl.no|components|
+|1|tillage|
+|2|belt drives|
 
 ![](https://github.com/m-division-2018-2019/Team-10/blob/master/concept.jpg)
 
