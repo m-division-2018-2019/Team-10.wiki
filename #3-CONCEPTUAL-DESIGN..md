@@ -120,9 +120,9 @@ Design 3
 |good storage|8|datum|-|-|++|
 |cost|7|datum|-|+|---|
 |wireless communication with long range|6|datum|++|-|-|
-|+ score|0|40|17|54|
-|-score|0|-15|-23|-27|
-|total|0|25|-6|27|
+|+ score|0|--|40|17|54|
+|-score|0|--|-15|-23|-27|
+|total|0|--|25|-6|27|
 
 The best concept selected is - 4
 
