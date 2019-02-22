@@ -103,8 +103,30 @@ Design 3
 
 ![](https://github.com/m-division-2018-2019/Team-10/blob/master/con2.jpg)
 
+|objectives|weightage|
+|----------|---------|
+|sowing seeds|10|
+|all terrain|9|
+|good storage and battery|8|
+|cost|7|
+|wireless communication with long range|6|
 
-Justifications:
+## PUGH CHART:
+
+|OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1| DESIGN IDEA 2| DESIGN IDEA 3| DESIGN IDEA 4|
+|----------|---------|-------------|--------------|--------------|--------------|
+|sowing seeds|10|datum|+|+|++|
+|all terrains|9|datum|++|-|++|
+|good storage|8|datum|-|-|++|
+|cost|7|datum|-|+|---|
+|wireless communication with long range|6|datum|++|-|-|
+|+ score|0|40|17|54|
+|-score|0|-15|-23|-27|
+|total|0|25|-6|27|
+
+The best concept selected is - 4
+
+## Justifications:
 
 |Design Idea no.|Objective|score given|Justification|
 |---------------|---------|-----------|-------------|
