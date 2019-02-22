@@ -130,39 +130,39 @@ The best concept selected is - 4
 
 |Design Idea no.|Objective|score given|Justification|
 |---------------|---------|-----------|-------------|
-|1             |Sowing seeds|        |             |
-|               |All Terrain |        |             |
-|               |Good storage|        |             |
-|               | Cost       |        |             |
+|1              |Sowing seeds| datum  |basic design covering all objectives reasonably on rough evaluation|
+|               |All Terrain |  datum |             |
+|               |Good storage|  datum |             |
+|               | Cost       |   datum|             |
 |               | Wireless communication|        |             |
 
 
 
 |Design Idea no.|Objective|score given|Justification|
 |---------------|---------|-----------|-------------|
-|2             |Sowing seeds|        |             |
-|               | All Terrain|        |             |
-|               | Good storage|        |             |
-|               | Cost        |        |             |
-|               | Wireless communication|        |             |
+|2             |Sowing seeds|+        |   includes a pointed plough and queue system    |
+|               | All Terrain|++       |    uses belts in wheels         |
+|               | Good storage|-       |     has a conical funnel        |
+|               | Cost        |-        |       belts will increase cost      |
+|               | Wireless communication|++        |     wifi is better than bluetooth        |
 
 
 |Design Idea no.|Objective|score given|Justification|
 |---------------|---------|-----------|-------------|
-|3            |Sowing seeds|        |             |
-|               | All Terrain|        |             |
-|               | Good storage|        |             |
-|               | Cost|        |             |
-|               | Wireless communication|        |             |
+|3            |Sowing seeds| +  |includes multiple ploughs with incorporated channels for inserting seeds   |
+|               | All Terrain|   -     |      includes thin wheel wheels       |
+|               | Good storage|   -     |      includes thin rectangular compartment       |
+|               | Cost|        |    +         | simple design
+|               | Wireless communication|  -      |       bluetooth is better than nfc      |
 
 
 |Design Idea no.|Objective|score given|Justification|
 |---------------|---------|-----------|-------------|
-|4             |Sowing seeds|        |             |
-|               | All Terrain|        |             |
-|               |  Good storage|        |             |
-|               | Cost|        |             |
-|               | Wireless communication |        |             |
+|4             |Sowing seeds|   ++     |      includes separate systems for digging, inserting      |
+|               | All Terrain|    ++    |        includes 3 sided track system     |
+|               |  Good storage|    ++    |      separate chamber for seeds       |
+|               | Cost|  ---      |      different systems makes it considerably expensive     |
+|               | Wireless communication |   -     |      zigbee is better than bluetooth       |
 
 
 
