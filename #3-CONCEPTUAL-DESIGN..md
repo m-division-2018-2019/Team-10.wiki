@@ -107,6 +107,45 @@ Design 3
 Justifications:
 
 |Design Idea no.|Objective|score given|Justification|
+|---------------|---------|-----------|-------------|
+|1|             |Sowing seeds|        |             |
+|               |All Terrain |        |             |
+|               |Good storage|        |             |
+|               | Cost       |        |             |
+|               | Wireless communication|        |             |
+
+
+
+|Design Idea no.|Objective|score given|Justification|
+|---------------|---------|-----------|-------------|
+|2|             |Sowing seeds|        |             |
+|               | All Terrain|        |             |
+|               | Good storage|        |             |
+|               | Cost        |        |             |
+|               | Wireless communication|        |             |
+
+
+|Design Idea no.|Objective|score given|Justification|
+|---------------|---------|-----------|-------------|
+|3|             |Sowing seeds|        |             |
+|               | All Terrain|        |             |
+|               | Good storage|        |             |
+|               | Cost|        |             |
+|               | Wireless communication|        |             |
+
+
+|Design Idea no.|Objective|score given|Justification|
+|---------------|---------|-----------|-------------|
+|4|             |Sowing seeds|        |             |
+|               | All Terrain|        |             |
+|               |  Good storage|        |             |
+|               | Cost|        |             |
+|               | Wireless communication |        |             |
+
+
+
+
+
 
 
 
