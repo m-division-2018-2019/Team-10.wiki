@@ -104,6 +104,12 @@ Design 3
 ![](https://github.com/m-division-2018-2019/Team-10/blob/master/con2.jpg)
 
 
+Justifications:
+
+|Design Idea no.|Objective|score given|Justification|
+
+
+
 
 
 
