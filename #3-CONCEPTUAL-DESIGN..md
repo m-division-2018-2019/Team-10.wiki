@@ -86,6 +86,7 @@ Concept design
 design 1
 
 |sl.no|components|
+|-----|----------|
 |1|tillage|
 |2|belt drives|
 
@@ -100,6 +101,9 @@ Design 2
 Design 3
 
 |sl.no|components|
+|-----|----------|
+|1|sieve tubes|
+|2|spade|
 
 ![](https://github.com/m-division-2018-2019/Team-10/blob/master/con2.jpg)
 
