@@ -108,6 +108,7 @@ Design 2
 
 
 |sl.no|components|
+|-----|----------|
 |1|belt drives|
 |2|mini plough|
 
@@ -123,6 +124,7 @@ Design 3
 ![](https://github.com/m-division-2018-2019/Team-10/blob/master/con2.jpg)
 
 Design 4:
+
 |sl.no|components|
 |-----|----------|
 |1|hopper|
