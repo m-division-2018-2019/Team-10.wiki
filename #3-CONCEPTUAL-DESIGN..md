@@ -11,10 +11,7 @@
 ***
 
 
-List the _**inputs**_ and _**outputs**_ of the system and represent _**BLACK BOX MODEL**_:
-
-
-***
+## List the _inputs_ and _outputs_ of the system and represent _BLACK BOX MODEL_:
 
 
 |SERIAL NO.|INPUTS|OUTPUTS|
@@ -24,7 +21,7 @@ List the _**inputs**_ and _**outputs**_ of the system and represent _**BLACK BOX
 |**03.**|_**GESTURES**_ -> **[Data]**|_**Digital signals**_ to Arduino micro-controller. -> **[Data]**|
 
 
-## BLACK BOX REPRESENTATION:
+### BLACK BOX REPRESENTATION:
 
 
 ![](https://github.com/m-division-2018-2019/Team-10/blob/master/SS_BBX.PNG)
@@ -33,10 +30,7 @@ List the _**inputs**_ and _**outputs**_ of the system and represent _**BLACK BOX
 ***
 
 
-List the _**functions**_ of the system:
-
-
-***
+## List the _functions_ of the system:
 
 
 **01.** _**DIG**_ - _**A hole**_ of dimensions - _**Ø2.5 cm and 7 cm depth**_ - to fit all types of seeds.
@@ -52,7 +46,7 @@ List the _**functions**_ of the system:
 **06.** _**MOVEMENT**_ - _**Traverse**_ across _**all types**_ of regions to _**sow**_ the seeds using _**4 basic directions to move.**_
 
 
-## FLOW CHART:
+### FLOW CHART:
 
 
 ![](https://github.com/m-division-2018-2019/Team-10/blob/master/SS_FC.PNG)
@@ -61,13 +55,10 @@ List the _**functions**_ of the system:
 ***
 
 
-Write the _**GLASS BOX**_ representation of the system in terms of _**functional blocks**_ (_requirements in the system with respect to **user actions.**_)
+## Write the _GLASS BOX_ representation of the system in terms of _functional blocks_ (_requirements in the system with respect to user actions._):
 
 
-***
-
-
-## GLASS BOX REPRESENTATION:
+### GLASS BOX REPRESENTATION:
 
 
 ![](https://github.com/m-division-2018-2019/Team-10/blob/master/SS_GBX.PNG)
@@ -76,7 +67,7 @@ Write the _**GLASS BOX**_ representation of the system in terms of _**functional
 ***
 
 
-Complete the _**MORPHOLOGICAL CHART**_ by exploring the _**other alternative means**_ of achieving the functions:
+## Complete the _MORPHOLOGICAL CHART_ by exploring the _other alternative means_ of achieving the functions:
 
 
 |SERIAL NO.|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
@@ -89,7 +80,11 @@ Complete the _**MORPHOLOGICAL CHART**_ by exploring the _**other alternative mea
 |_**06.**_|**MOVEMENT.**|_**TRACKS**_|_**ROLLER**_|_**ATV WHEELS**_|_**IWD**_|
 
 
-Concept design
+***
+
+
+## CONCEPT DESIGNS:
+
 
 design 1
 
