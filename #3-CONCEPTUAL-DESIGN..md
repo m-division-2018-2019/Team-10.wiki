@@ -1,6 +1,6 @@
 ## PROBLEM DEFINITION:
 
-> Design a robot that will _**sow all types of seeds.**_ The robot should be an _**all-terrain machine**_ that will work in all types of grounds. The robot should have a _**long range, wireless and non-conventional**_ remote control system. The complete robot should not cost more than _**Rs. 5000.**_ The robot should _**work for a long time**_ in one cycle and should have a _**robust design**_ to handle all physical situations easily. The _**dimensions**_ of the robot should not exceed _**1m x 0.3m x 0.3m**_ (L x B x H). The robot should be completed _**within 4th MAY 2019.**_ The robot should have a _**min. operational range of 3 meters.**_ The robot should feature _**separate compartments**_ for seeds and water and a separate body performing the sowing. The robot should _**perform**_ the following tasks:
+> Design a robot that will _**sow all types of seeds.**_ The robot should be an _**all-terrain machine**_ that will work in all types of grounds. The robot should have a _**long range, wireless and non-conventional**_ remote control system. The complete robot should not cost more than _**Rs. 5000.**_ The robot should _**work for a long time**_ in one cycle and should have a _**robust design**_ to handle all physical situations easily. The _**dimensions**_ of the robot should not exceed _**1m x 0.3m x 0.3m**_ (L x B x H). The robot should be completed _**within 4th MAY 2019.**_ The robot should have a _**min. operational range of 3 meters.**_ The robot should feature _**separate compartment for seeds**_ and a separate body performing the sowing. The robot should _**perform**_ the following tasks:
 * _**DIG**_ - _**A hole**_ of dimensions - _**Ø2.5 cm and 7 cm depth**_ - to fit all types of seeds.
 
 * _**INSERT**_ - Seeds _**one at a time**_ in to the hole.
@@ -27,26 +27,35 @@ List the _**inputs**_ and _**outputs**_ of the system and represent _**BLACK BOX
 ## BLACK BOX REPRESENTATION:
 
 
-![](https://github.com/m-division-2018-2019/Team-10/blob/master/black%20box.PNG)
-
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/SS_BBX.PNG)
 
 
 ***
 
 
-## GLASS BOX REPRESENTATION:
+List the _**functions**_ of the system:
 
-### List the functions of the system:
 
-**01.** _**SOW SEEDS**_ - _**Sow seeds**_ of almost all types by _**digging**_ - _**a hole**_ of a suitable size which can _**accommodate by and large all sorts of seeds,**_ _**inserting**_ - the seeds _**one by one**_ in to the hole, _**filling**_ - _**the hole**_ after inserting the seed, and, _**water**_ - _**the seed**_ a little bit.
+***
 
-**03.** _**GESTURE OPERATION**_ - _**Recognize the gestures**_ produced by the user and _**perform the corresponding task.**_
 
-**02.** _**COMMUNICATE**_ - _**Receive**_ instructions via _**gestures,**_ _**capture**_ surroundings using _**a camera**_ and _**broadcast**_ the same using a _**transceiver.**_
+**01.** _**DIG**_ - _**A hole**_ of dimensions - _**Ø2.5 cm and 7 cm depth**_ - to fit all types of seeds.
 
-**03.** _**MOVEMENT**_ - _**Traverse**_ across the region to _**sow**_ the seeds using _**4 basic directions to move.**_
+**02.** _**INSERT**_ - Seeds _**one at a time**_ in to the hole.
 
-**03.** _**BROADCAST**_ - _**What's happening around**_ and/or _**its actions**_ to accordingly monitor it.
+**03.** _**FILL**_ - _**The hole**_ after putting the seed inside the hole.
+
+**04.** _**GESTURE OPERATION**_ - Produce _**physical gestures to control**_ the robot's actions.
+
+**05.** _**COMMUNICATION**_ - Receive signals generated from gestures through _**wireless medium**_ to _**perform the corresponding task.**_
+
+**06.** _**MOVEMENT**_ - _**Traverse**_ across _**all types**_ of regions to _**sow**_ the seeds using _**4 basic directions to move.**_
+
+
+## FLOW CHART:
+
+
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/SS_FC.PNG)
 
 
 ***
@@ -55,43 +64,30 @@ List the _**inputs**_ and _**outputs**_ of the system and represent _**BLACK BOX
 Write the _**GLASS BOX**_ representation of the system in terms of _**functional blocks**_ (_requirements in the system with respect to **user actions.**_)
 
 
-
-![](https://github.com/m-division-2018-2019/Team-10/blob/master/glass%20box.PNG)
-
+***
 
 
+## GLASS BOX REPRESENTATION:
 
 
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/SS_GBX.PNG)
 
 
+***
 
 
+Complete the _**MORPHOLOGICAL CHART**_ by exploring the _**other alternative means**_ of achieving the functions:
 
 
+|SERIAL NO.|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
+|----------|--------|------|------|------|------|
+|_**01.**_|**DIGGING.**|_**TILLER**_|_**TROWEL**_|_**CHISEL PLOUGH**_|_**EARTH AUGER**_|
+|_**02.**_|**INSERTING.**|_**BELTS**_|_**SIEVE OUTLET**_|_**HERD FEEDER**_|_**ROBOTIC ARM**_|
+|_**03.**_|**FILLING.**|_**SOIL INJECTOR**_|_**BREAKER HAMMER**_|_**SCRAPER**_|_**RACK AND PINION BUCKET**_|
+|_**04.**_|**GESTURE OPERATION.**|_**ACCELEROMETER**_|_**ULTRASONIC SENSOR**_|_**INFRARED SENSOR**_|_**FLEX SENSOR**_|
+|_**05.**_|**COMMUNICATION.**|_**ZIGBEE**_|_**NFC**_|_**BLUETOOTH**_|_**WI-FI**_|
+|_**06.**_|**MOVEMENT.**|_**TRACKS**_|_**ROLLER**_|_**ATV WHEELS**_|_**IWD**_|
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-**Morphological chart**
-
-
-|sl no|function|mean 1|mean 2|mean 3|mean 4|
-|-----|--------|------|------|------|------|
-|1    |digging hole|tillage|chisel plough |drill|trowel|
-|2    |sowing seeds|through belt drives|herd feeder|hopper|sieve outlet|
 
 Concept design
 
