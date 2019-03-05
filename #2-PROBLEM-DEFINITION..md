@@ -113,11 +113,11 @@ _Based on the information gathered **through interaction with client, initial su
 
 **04.** The _**minimum**_ operational range of the robot should be _**3 meters.**_
 
-**05.** The robot should have _**separate compartments**_ for seeds and a _**separate body to perform sowing.**_
+**05.** The robot should have _**separate compartment for seeds**_ and a _**separate body to perform sowing.**_
 
 ## PROBLEM DEFINITION (VERSION 1.2)
 
-> Design a robot that will sow all types of seeds. The robot should be an all-terrain machine that will work in all types of grounds. The robot should have a long range, wireless and non-conventional remote control system. The complete robot should not cost more than Rs. 5000. The robot should work for a long time in one cycle and should have a robust design to handle all physical situations easily. The dimensions of the robot should not exceed 1m x 0.3m x 0.3m (L x B x H). The robot should be completed within 4th MAY 2019. The robot should have a min. operational range of 3 meters. The robot should feature separate compartments for seeds and a separate body performing the sowing.
+> Design a robot that will sow all types of seeds. The robot should be an all-terrain machine that will work in all types of grounds. The robot should have a long range, wireless and non-conventional remote control system. The complete robot should not cost more than Rs. 5000. The robot should work for a long time in one cycle and should have a robust design to handle all physical situations easily. The dimensions of the robot should not exceed 1m x 0.3m x 0.3m (L x B x H). The robot should be completed within 4th MAY 2019. The robot should have a min. operational range of 3 meters. The robot should feature separate compartment for seeds and a separate body performing the sowing.
 
 ### 1.D: FUNCTIONS OF THE INSTRUMENT:
 
@@ -129,7 +129,7 @@ _Based on the information gathered **through interaction with client, initial su
 
 ## PROBLEM DEFINITION (VERSION 1.3):
 
-> Design a robot that will _**sow all types of seeds.**_ The robot should be an _**all-terrain machine**_ that will work in all types of grounds. The robot should have a _**long range, wireless and non-conventional**_ remote control system. The complete robot should not cost more than _**Rs. 5000.**_ The robot should _**work for a long time**_ in one cycle and should have a _**robust design**_ to handle all physical situations easily. The _**dimensions**_ of the robot should not exceed _**1m x 0.3m x 0.3m**_ (L x B x H). The robot should be completed _**within 4th MAY 2019.**_ The robot should have a _**min. operational range of 3 meters.**_ The robot should feature _**separate compartments**_ for seeds and water and a separate body performing the sowing. The robot should _**perform**_ the following tasks:
+> Design a robot that will _**sow all types of seeds.**_ The robot should be an _**all-terrain machine**_ that will work in all types of grounds. The robot should have a _**long range, wireless and non-conventional**_ remote control system. The complete robot should not cost more than _**Rs. 5000.**_ The robot should _**work for a long time**_ in one cycle and should have a _**robust design**_ to handle all physical situations easily. The _**dimensions**_ of the robot should not exceed _**1m x 0.3m x 0.3m**_ (L x B x H). The robot should be completed _**within 4th MAY 2019.**_ The robot should have a _**min. operational range of 3 meters.**_ The robot should feature _**separate compartment for seeds**_ and a separate body performing the sowing. The robot should _**perform**_ the following tasks:
 * _**DIG**_ - _**A hole**_ of dimensions - _**Ø2.5 cm and 7 cm depth**_ - to fit all types of seeds.
 
 * _**INSERT**_ - Seeds _**one at a time**_ in to the hole.
