@@ -119,7 +119,7 @@ _Based on the information gathered **through interaction with client, initial su
 
 > Design a robot that will sow all types of seeds. The robot should be an all-terrain machine that will work in all types of grounds. The robot should have a long range, wireless and non-conventional remote control system. The complete robot should not cost more than Rs. 5000. The robot should work for a long time in one cycle and should have a robust design to handle all physical situations easily. The dimensions of the robot should not exceed 1m x 0.3m x 0.3m (L x B x H). The robot should be completed within 4th MAY 2019. The robot should have a min. operational range of 3 meters. The robot should feature separate compartment for seeds and a separate body performing the sowing.
 
-### 1.D: FUNCTIONS OF THE INSTRUMENT:
+### 1.D: FUNCTIONS OF THE ROBOT:
 
 **01.** _**DIG**_ : A hole of dimensions - Ø2.5 cm and 7 cm depth - to accommodate all types of seeds.
 
