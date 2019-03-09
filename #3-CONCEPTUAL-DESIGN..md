@@ -72,12 +72,12 @@
 
 |SERIAL NO.|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |----------|--------|------|------|------|------|
-|_**01.**_|**DIGGING.**|_**TILLER**_|_**TROWEL**_|_**CHISEL PLOUGH**_|_**EARTH AUGER**_|
-|_**02.**_|**INSERTING.**|_**BELTS**_|_**SIEVE OUTLET**_|_**HERD FEEDER**_|_**ROBOTIC ARM**_|
-|_**03.**_|**FILLING.**|_**SOIL INJECTOR**_|_**BREAKER HAMMER**_|_**SCRAPER**_|_**RACK AND PINION BUCKET**_|
-|_**04.**_|**GESTURE OPERATION.**|_**ACCELEROMETER**_|_**ULTRASONIC SENSOR**_|_**INFRARED SENSOR**_|_**FLEX SENSOR**_|
-|_**05.**_|**COMMUNICATION.**|_**ZIGBEE**_|_**NFC**_|_**BLUETOOTH**_|_**WI-FI**_|
-|_**06.**_|**MOVEMENT.**|_**TRACKS**_|_**ROLLER**_|_**ATV WHEELS**_|_**IWD**_|
+|**01.**|**DIGGING.**|_**TILLER**_|_**TROWEL**_|_**CHISEL PLOUGH**_|_**EARTH AUGER**_|
+|**02.**|**INSERTING.**|_**BELTS**_|_**SIEVE OUTLET**_|_**HERD FEEDER**_|_**ROBOTIC ARM**_|
+|**03.**|**FILLING.**|_**SOIL INJECTOR**_|_**BREAKER HAMMER**_|_**SCRAPER**_|_**RACK AND PINION BUCKET**_|
+|**04.**|**GESTURE OPERATION.**|_**ACCELEROMETER**_|_**ULTRASONIC SENSOR**_|_**INFRARED SENSOR**_|_**FLEX SENSOR**_|
+|**05.**|**COMMUNICATION.**|_**ZIGBEE**_|_**NFC**_|_**BLUETOOTH**_|_**WI-FI**_|
+|**06.**|**MOVEMENT.**|_**TRACKS**_|_**ROLLER**_|_**ATV WHEELS**_|_**IWD**_|
 
 
 ***
@@ -119,95 +119,36 @@
 ***
 
 
-Design 3
+### DESIGN NO. 03:
 
-|sl.no|components|
-|-----|----------|
-|1|sieve tubes|
-|2|spade|
-
-![](https://github.com/m-division-2018-2019/Team-10/blob/master/con2.jpg)
-
-Design 4:
-
-|sl.no|components|
-|-----|----------|
-|1|hopper|
-|2|mini drill|
-|3|tracks|
-
-
-![](https://github.com/m-division-2018-2019/Team-10/blob/master/IMG_20190222_110821.jpg)
-
-|objectives|weightage|
-|----------|---------|
-|sowing seeds|10|
-|all terrain|9|
-|good storage and battery|8|
-|cost|7|
-|wireless communication with long range|6|
-
-## PUGH CHART:
-
-|OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1| DESIGN IDEA 2| DESIGN IDEA 3| DESIGN IDEA 4|
-|----------|---------|-------------|--------------|--------------|--------------|
-|sowing seeds|10|datum|+|+|++|
-|all terrains|9|datum|++|-|++|
-|good storage|8|datum|-|-|++|
-|cost|7|datum|-|+|---|
-|wireless communication with long range|6|datum|++|-|-|
-|+ score|0|--|40|17|54|
-|-score|0|--|-15|-23|-27|
-|total|0|--|25|-6|27|
-
-The best concept selected is - 4
-
-## Justifications:
-
-|Design Idea no.|Objective|score given|Justification|
-|---------------|---------|-----------|-------------|
-|1              |Sowing seeds| datum  |basic design covering all objectives reasonably on rough evaluation|
-|               |All Terrain |  datum |             |
-|               |Good storage|  datum |             |
-|               | Cost       |   datum|             |
-|               | Wireless communication|        |             |
-
-
-
-|Design Idea no.|Objective|score given|Justification|
-|---------------|---------|-----------|-------------|
-|2             |Sowing seeds|+        |   includes a pointed plough and queue system    |
-|               | All Terrain|++       |    uses belts in wheels         |
-|               | Good storage|-       |     has a conical funnel        |
-|               | Cost        |-        |       belts will increase cost      |
-|               | Wireless communication|++        |     wifi is better than bluetooth        |
-
-
-|Design Idea no.|Objective|score given|Justification|
-|---------------|---------|-----------|-------------|
-|3            |Sowing seeds| +  |includes multiple ploughs with incorporated channels for inserting seeds   |
-|               | All Terrain|   -     |      includes thin wheel wheels       |
-|               | Good storage|   -     |      includes thin rectangular compartment       |
-|               | Cost|       +         | simple design|
-|               | Wireless communication|  -      |       bluetooth is better than nfc      |
-
-
-|Design Idea no.|Objective|score given|Justification|
-|---------------|---------|-----------|-------------|
-|4             |Sowing seeds|   ++     |      includes separate systems for digging, inserting      |
-|               | All Terrain|    ++    |        includes 3 sided track system     |
-|               |  Good storage|    ++    |      separate chamber for seeds       |
-|               | Cost|  ---      |      different systems makes it considerably expensive     |
-|               | Wireless communication |   -     |      zigbee is better than bluetooth       |
+|SERIAL NO.|FUNCTION|COMPONENTS|
+|----------|--------|----------|
+|**01.**|**DIGGING**|_**CHISEL PLOUGH**_|
+|**02.**|**INSERTING**|_**HERD FEEDER**_|
+|**03.**|**FILLING**|_**SCRAPER**_|
+|**04.**|**GESTURE OPERATION**|_**INFRARED SENSOR**_|
+|**05.**|**COMMUNICATION**|_**BLUETOOTH**_|
+|**06.**|**MOVEMENT**|_**ATV WHEELS**_|
 
 
 
 
+***
+
+
+### DESIGN NO. 01:
+
+|SERIAL NO.|FUNCTION|COMPONENTS|
+|----------|--------|----------|
+|**01.**|**DIGGING**|_**EARTH AUGER**_|
+|**02.**|**INSERTING**|_**ROBOTIC ARM**_|
+|**03.**|**FILLING**|_**RACK AND PINION BUCKET**_|
+|**04.**|**GESTURE OPERATION**|_**FLEX SENSOR**_|
+|**05.**|**COMMUNICATION**|_**WI-FI**_|
+|**06.**|**MOVEMENT**|_**IWD**_|
 
 
 
 
-
-
-
+***
 
