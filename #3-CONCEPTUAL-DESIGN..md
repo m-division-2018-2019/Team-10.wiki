@@ -85,25 +85,39 @@
 
 ## CONCEPT DESIGNS:
 
+### DESIGN NO. 01:
 
-design 1
-
-|sl.no|components|
-|-----|----------|
-|1|tillage|
-|2|belt drives|
-
-![](https://github.com/m-division-2018-2019/Team-10/blob/master/concept.jpg)
-
-Design 2
+|SERIAL NO.|FUNCTION|COMPONENTS|
+|----------|--------|----------|
+|**01.**|**DIGGING**|_**TILLER**_|
+|**02.**|**INSERTING**|_**BELTS**_|
+|**03.**|**FILLING**|_**SOIL INJECTOR**_|
+|**04.**|**GESTURE OPERATION**|_**ACCELEROMETER**_|
+|**05.**|**COMMUNICATION**|_**ZIGBEE**_|
+|**06.**|**MOVEMENT**|_**TRACKS**_|
 
 
-|sl.no|components|
-|-----|----------|
-|1|belt drives|
-|2|mini plough|
 
-![](https://github.com/m-division-2018-2019/Team-10/blob/master/con1.jpg)
+
+***
+
+
+### DESIGN NO. 02:
+
+|SERIAL NO.|FUNCTION|COMPONENTS|
+|----------|--------|----------|
+|**01.**|**DIGGING**|_**TROWEL**_|
+|**02.**|**INSERTING**|_**SIEVE OUTLET**_|
+|**03.**|**FILLING**|_**BREAKER HAMMER**_|
+|**04.**|**GESTURE OPERATION**|_**ULTRASONIC SENSOR**_|
+|**05.**|**COMMUNICATION**|_**NFC**_|
+|**06.**|**MOVEMENT**|_**ROLLER**_|
+
+
+
+
+***
+
 
 Design 3
 
