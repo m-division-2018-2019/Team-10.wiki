@@ -17,7 +17,7 @@
 |SERIAL NO.|INPUTS|OUTPUTS|
 |----------|------|-------|
 |**01.**|_**ELECTRICITY**_ -> **[Energy]**|_**Rotation**_ of Wheels, _**Rectilinear movement**_ of Robot and _**Dissipated**_ Heat. -> **[Energy]**|
-|**02.**|_**SEEDS**_ -> **[Material]**|_**Seeds**_ and_. -> **[Material]**|
+|**02.**|_**SEEDS**_ -> **[Material]**|_**Seeds**_ -> **[Material]**|
 |**03.**|_**GESTURES**_ -> **[Data]**|_**Digital signals**_ to Arduino micro-controller. -> **[Data]**|
 
 
