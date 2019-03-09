@@ -24,7 +24,7 @@
 ### BLACK BOX REPRESENTATION:
 
 
-![](https://github.com/m-division-2018-2019/Team-10/blob/master/SS_BBX.PNG)
+
 
 
 ***
@@ -49,7 +49,7 @@
 ### FLOW CHART:
 
 
-![](https://github.com/m-division-2018-2019/Team-10/blob/master/SS_FC.PNG)
+
 
 
 ***
@@ -61,7 +61,7 @@
 ### GLASS BOX REPRESENTATION:
 
 
-![](https://github.com/m-division-2018-2019/Team-10/blob/master/SS_GBX.PNG)
+
 
 
 ***
