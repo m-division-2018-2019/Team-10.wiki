@@ -96,7 +96,9 @@
 |**05.**|**COMMUNICATION**|_**ZIGBEE**_|
 |**06.**|**MOVEMENT**|_**TRACKS**_|
 
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/CONCEPTUAL%20DESIGN%20(ROBOT)%20-%20INDRANI.jpg)
 
+_**Fig.** Conceptual Design No. 01 for Seed Planting Robot._
 
 
 ***
@@ -113,7 +115,11 @@
 |**05.**|**COMMUNICATION**|_**NFC**_|
 |**06.**|**MOVEMENT**|_**ROLLER**_|
 
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/CONCEPTUAL%20DESIGN%20(ROBOT)%20-%20RASHMI.jpg)
 
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/CONCEPTUAL%20DESIGN%20(ROBOT)%20-%20RASHMI%20(2).jpg)
+
+_**Fig.** Conceptual Design No. 02 for Seed Planting Robot._
 
 
 ***
@@ -130,13 +136,15 @@
 |**05.**|**COMMUNICATION**|_**BLUETOOTH**_|
 |**06.**|**MOVEMENT**|_**ATV WHEELS**_|
 
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/CONCEPTUAL%20DESIGN%20(ROBOT)%20-%20SAMPRITA.jpg)
 
+_**Fig.** Conceptual Design No. 03 for Seed Planting Robot._
 
 
 ***
 
 
-### DESIGN NO. 01:
+### DESIGN NO. 04:
 
 |SERIAL NO.|FUNCTION|COMPONENTS|
 |----------|--------|----------|
@@ -147,7 +155,13 @@
 |**05.**|**COMMUNICATION**|_**WI-FI**_|
 |**06.**|**MOVEMENT**|_**IWD**_|
 
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/CONCEPTUAL%20DESIGN%20(ROBOT)%20-%20DIPANGSHUMAN.jpg)
 
+_**Fig.** Conceptual Design No. 04 for Seed Planting Robot._
+
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/CONCEPTUAL%20DESIGN%20(CONTROLLER)%20-%20DIPANGSHUMAN.jpg)
+
+_**Fig.** Conceptual Design No. 04 for Gesture Operated Remote Controller for Seed Planting Robot._
 
 
 ***
