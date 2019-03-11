@@ -41,6 +41,13 @@
 
 |PART NAME|MATERIAL|DESCRIPTION|QUANTITY|FABRICATION PROCESS|
 |---------|--------|-----------|--------|-------------------|
+|dc geared motors|-|60rpm|4|-|
+|relay|-|2 channel relay|4|-|
+|connecting wires|-|pvc coated copper wire|-|-|
+|jumper wires|-|male to female,male to male connectors|-|-|
+|bread board|plastic material|-|1|-|
+|chassis|-|-|1|-|
+
 
 
 ***
