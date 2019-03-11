@@ -17,7 +17,7 @@
 |PART NAME|MATERIAL|DESCRIPTION|QUANTITY|FABRICATION PROCESS|
 |---------|--------|-----------|--------|-------------------|
 |arduino mega|-|2560|1|-|
-|lipo battery|-|7.4v||1|-|
+|lipo battery|-|7.4v|1|-|
 
 
 ***
