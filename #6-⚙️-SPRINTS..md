@@ -12,12 +12,6 @@ _**Fig.** Flow Chart of processes of the Communication Unit._
 
 _**Fig.** Circuit diagram of the Communication Unit._
 
-## 3D MODEL:
-
-
-
-_**Fig.** CAD diagram of the Communication Unit._
-
 ## BILL OF MATERIALS:
 
 |PART NAME|MATERIAL|DESCRIPTION|QUANTITY|FABRICATION PROCESS|
@@ -51,9 +45,11 @@ _**Fig.** Circuit diagram of the Movement Unit._
 
 ## 3D MODEL:
 
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/CAD_MUT_IWD_WA.PNG)
 
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/CAD_MUT_IWD_WD.PNG)
 
-_**Fig.** CAD diagram of the Movement Unit._
+_**Fig.** CAD diagrams of the components of the Movement Unit - the **IWD Wheel Assembly,** and the **IWD Wheel Design** **(TOP TO BOTTOM).**_
 
 ## BILL OF MATERIALS:
 
@@ -87,9 +83,13 @@ _**Fig.** Circuit diagram of the Sowing Unit._
 
 ## 3D MODEL:
 
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/CAD_SUT_EA.PNG)
 
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/CAD_SUT_RP.PNG)
 
-_**Fig.** CAD diagram of the Sowing Unit._
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/CAD_SUT_RPB.PNG)
+
+_**Fig.** CAD diagrams of the components of the Sowing Unit - the **Earth Auger,** the **Rack and Pinion assembly,** and the **Rack and Pinion Bucket.** **(TOP TO BOTTOM).**_
 
 ## BILL OF MATERIALS:
 
