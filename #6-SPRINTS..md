@@ -16,8 +16,12 @@
 
 |PART NAME|MATERIAL|DESCRIPTION|QUANTITY|FABRICATION PROCESS|
 |---------|--------|-----------|--------|-------------------|
-|arduino mega|-|2560|1|-|
-|lipo battery|-|7.4v|1|-|
+|**Arduino MEGA 2560 R3.**|**----**|ATmega 2560 based **micro-controller board.**|**01**|**----**|
+|**Flex Sensor 4.5''.**|**----**|**Flex** dependent **variable resistance.**|**01**|**----**|
+|**Accelerometer and Gyro.**|**----**|A **triple axis** accelerometer and gyro for very deep **motion detection and analysis.**|**01**|**----**|
+|**Logic Level Converter _(Bi-Directional)_.**|**----**|Used to **coordinate voltage levels between 5V controllers and 3.3V components and vice versa.**|**01**|**----**|
+|**Wi-Fi Module.**|**----**|Used to **connect the robot to the _IoT_.**|**01**|**----**|
+|**Lithium Polymer Battery.**|**----**|**Power source** of the robot.|**01**|**----**|
 
 
 ***
