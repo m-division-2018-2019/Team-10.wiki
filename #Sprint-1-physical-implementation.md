@@ -90,6 +90,8 @@ There is data interaction between the communication system and the movement subs
    }
  }
 `
+## FUNCTIONALITY TEST REPORT
+The bot is able to move according to the instructions(forward, backward, left, right) given from the Bluetooth app.
 
 
 
