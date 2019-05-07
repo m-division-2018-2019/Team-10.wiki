@@ -87,3 +87,5 @@ There is a data interaction between communication subsystem and all other subsys
    }
  }
 `
+##FUNCTIONALITY TEST REPORT:
+The bot is able to move according to instructions given from the Bluetooth app.
