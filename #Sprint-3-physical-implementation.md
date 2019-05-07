@@ -122,3 +122,5 @@ void loop()
   }
 }
 `
+##FUNCTIONALITY TEST REPORT
+The bot is able to dig the holes  and sow the seeds into the holes through robotic arm. Then holes are filled by bucket.  
