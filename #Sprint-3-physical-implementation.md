@@ -89,11 +89,21 @@ void loop()
     digitalWrite(5,HIGH);
     Serial.println("DIGGING ACW"); 
   }
-  else if(c=='9')
+   else if(c=='9')
   {
     digitalWrite(4,LOW);
     digitalWrite(5,LOW);
-    Serial.println("DIGGING STOP"); 
+    Serial.println("DIGGING stop"); 
+  }
+  else if(c=='12')
+  {
+    digitalWrite(6,HIGH);
+    digitalWrite(7,LOW);
+  }
+  else if(c=='13')
+  {
+    digitalWrite(6,LOW);
+    digitalWrite(7,HIGH);
   }
  {
   for (pos = 0; pos<= 180; pos += 1)
