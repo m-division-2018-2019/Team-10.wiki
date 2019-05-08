@@ -45,9 +45,9 @@ _**Fig.** Circuit diagram of the Movement Unit._
 
 ## 3D MODEL:
 
-![](https://github.com/m-division-2018-2019/Team-10/blob/master/CAD_MUT_IWD_WA.PNG)
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/SS_CHS_FAS.PNG)
 
-![](https://github.com/m-division-2018-2019/Team-10/blob/master/CAD_MUT_IWD_WD.PNG)
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/SS_WD_FAS.PNG)
 
 _**Fig.** CAD diagrams of the components of the Movement Unit - the **IWD Wheel Assembly,** and the **IWD Wheel Design** **(TOP TO BOTTOM).**_
 
@@ -83,13 +83,13 @@ _**Fig.** Circuit diagram of the Sowing Unit._
 
 ## 3D MODEL:
 
-![](https://github.com/m-division-2018-2019/Team-10/blob/master/CAD_SUT_EA.PNG)
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/SS_AGR_FAS.PNG)
 
-![](https://github.com/m-division-2018-2019/Team-10/blob/master/CAD_SUT_RP.PNG)
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/SS_RA_FAS.PNG)
 
-![](https://github.com/m-division-2018-2019/Team-10/blob/master/CAD_SUT_RPB.PNG)
+![](https://github.com/m-division-2018-2019/Team-10/blob/master/SS_BKT_FAS.PNG)
 
-_**Fig.** CAD diagrams of the components of the Sowing Unit - the **Earth Auger,** the **Rack and Pinion assembly,** and the **Rack and Pinion Bucket.** **(TOP TO BOTTOM).**_
+_**Fig.** CAD diagrams of the components of the Sowing Unit - the **Earth Auger,** the **Robotic Arm,** and the **Excavator Bucket.** **(TOP TO BOTTOM).**_
 
 ## BILL OF MATERIALS:
 
