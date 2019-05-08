@@ -95,12 +95,12 @@ void loop()
     digitalWrite(5,LOW);
     Serial.println("DIGGING stop"); 
   }
-  else if(c=='12')
+  else if(c=='10')
   {
     digitalWrite(6,HIGH);
     digitalWrite(7,LOW);
   }
-  else if(c=='13')
+  else if(c=='11')
   {
     digitalWrite(6,LOW);
     digitalWrite(7,HIGH);
